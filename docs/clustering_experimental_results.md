@@ -1,0 +1,3 @@
+# Clustering results used in the presentation
+
+The reference partition is a descriptive K-means solution with five groups and 15 original binary features in the exclusive analyzable population A. The 146,070 apps have 1,939 distinct profiles. C1 contains the single all-zero vector shared by 63,230 apps. Of these, 44,238 explicitly declare Data Not Collected and 18,992 have other analyzable labels. The first two PCA axes retain 60.4% of feature variance. Diagnostic and sensitivity plots use the recorded fit results. [Methodology](clustering_methodology.md) · [Result tables and fields](clustering_results_dictionary.md)

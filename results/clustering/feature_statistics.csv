@@ -1,0 +1,226 @@
+scope,genre,feature,positive,n,percent,constant,rare_or_nearly_universal
+A,All,tracking_declared,49293,146070,33.74614910659273,False,False
+A,All,data_category_identifiers,48486,146070,33.19367426576299,False,False
+A,All,data_category_diagnostics,27259,146070,18.66160060245088,False,False
+A,All,data_category_usage_data,37019,146070,25.343328541110427,False,False
+A,All,data_category_contact_info,36569,146070,25.035257068528786,False,False
+A,All,data_category_location,19696,146070,13.483946053262134,False,False
+A,All,data_category_user_content,21681,146070,14.842883548983364,False,False
+A,All,data_category_purchases,15508,146070,10.616827548435682,False,False
+A,All,data_category_financial_info,9316,146070,6.37776408571233,False,False
+A,All,data_category_other,7685,146070,5.261176148421989,False,False
+A,All,data_category_search_history,1659,146070,1.1357568289176423,False,False
+A,All,data_category_contacts,1741,146070,1.1918942972547408,False,False
+A,All,data_category_health_fitness,6579,146070,4.504004929143561,False,False
+A,All,data_category_sensitive,3446,146070,2.3591428767029505,False,False
+A,All,data_category_browsing_history,372,146070,0.25467241733415485,False,True
+A,Games,tracking_declared,32560,55486,58.68146919943769,False,False
+A,Games,data_category_identifiers,19788,55486,35.66305013877375,False,False
+A,Games,data_category_diagnostics,12930,55486,23.303175575820926,False,False
+A,Games,data_category_usage_data,17441,55486,31.433154309195114,False,False
+A,Games,data_category_contact_info,3457,55486,6.230400461377645,False,False
+A,Games,data_category_location,10007,55486,18.035180045416862,False,False
+A,Games,data_category_user_content,3353,55486,6.042965793173052,False,False
+A,Games,data_category_purchases,7688,55486,13.855747395739465,False,False
+A,Games,data_category_financial_info,1064,55486,1.9176008362469812,False,False
+A,Games,data_category_other,5903,55486,10.638719677035649,False,False
+A,Games,data_category_search_history,104,55486,0.18743466820459215,False,True
+A,Games,data_category_contacts,387,55486,0.6974732364920881,False,True
+A,Games,data_category_health_fitness,10,55486,0.018022564250441554,False,True
+A,Games,data_category_sensitive,19,55486,0.034242872075838954,False,True
+A,Games,data_category_browsing_history,112,55486,0.20185271960494539,False,True
+A,Social Networking,tracking_declared,2626,15199,17.277452463977895,False,False
+A,Social Networking,data_category_identifiers,5459,15199,35.91683663398908,False,False
+A,Social Networking,data_category_diagnostics,1956,15199,12.869267714981248,False,False
+A,Social Networking,data_category_usage_data,3063,15199,20.152641621159287,False,False
+A,Social Networking,data_category_contact_info,6897,15199,45.37798539377591,False,False
+A,Social Networking,data_category_location,2417,15199,15.902361997499835,False,False
+A,Social Networking,data_category_user_content,4452,15199,29.291400750049345,False,False
+A,Social Networking,data_category_purchases,815,15199,5.362194881242187,False,False
+A,Social Networking,data_category_financial_info,422,15199,2.776498453845648,False,False
+A,Social Networking,data_category_other,348,15199,2.289624317389302,False,False
+A,Social Networking,data_category_search_history,612,15199,4.026580696098428,False,False
+A,Social Networking,data_category_contacts,589,15199,3.875254950983617,False,False
+A,Social Networking,data_category_health_fitness,111,15199,0.7303112046845187,False,True
+A,Social Networking,data_category_sensitive,560,15199,3.684452924534509,False,False
+A,Social Networking,data_category_browsing_history,83,15199,0.5460885584577932,False,True
+A,Health & Fitness,tracking_declared,5444,42097,12.932037912440316,False,False
+A,Health & Fitness,data_category_identifiers,16486,42097,39.16193552984773,False,False
+A,Health & Fitness,data_category_diagnostics,9618,42097,22.84723376962729,False,False
+A,Health & Fitness,data_category_usage_data,11418,42097,27.123072903057224,False,False
+A,Health & Fitness,data_category_contact_info,20739,42097,49.264793215668575,False,False
+A,Health & Fitness,data_category_location,4285,42097,10.178872603748486,False,False
+A,Health & Fitness,data_category_user_content,11498,42097,27.313110197876334,False,False
+A,Health & Fitness,data_category_purchases,5821,42097,13.827588664275364,False,False
+A,Health & Fitness,data_category_financial_info,7388,42097,17.549944176544646,False,False
+A,Health & Fitness,data_category_other,1070,42097,2.5417488182055727,False,False
+A,Health & Fitness,data_category_search_history,583,42097,1.3848967859942514,False,False
+A,Health & Fitness,data_category_contacts,669,42097,1.5891868779247929,False,False
+A,Health & Fitness,data_category_health_fitness,6425,42097,15.262370240159632,False,False
+A,Health & Fitness,data_category_sensitive,2750,42097,6.532532009406846,False,False
+A,Health & Fitness,data_category_browsing_history,71,42097,0.16865809915195856,False,True
+A,Entertainment,tracking_declared,8663,33288,26.024393174717616,False,False
+A,Entertainment,data_category_identifiers,6753,33288,20.286589762076424,False,False
+A,Entertainment,data_category_diagnostics,2755,33288,8.276255707762557,False,False
+A,Entertainment,data_category_usage_data,5097,33288,15.311824080749819,False,False
+A,Entertainment,data_category_contact_info,5476,33288,16.45037250660899,False,False
+A,Entertainment,data_category_location,2987,33288,8.973203556837298,False,False
+A,Entertainment,data_category_user_content,2378,33288,7.143715453016102,False,False
+A,Entertainment,data_category_purchases,1184,33288,3.5568372987262675,False,False
+A,Entertainment,data_category_financial_info,442,33288,1.327805815909637,False,False
+A,Entertainment,data_category_other,364,33288,1.0934871425138188,False,False
+A,Entertainment,data_category_search_history,360,33288,1.0814708002883922,False,False
+A,Entertainment,data_category_contacts,96,33288,0.2883922134102379,False,True
+A,Entertainment,data_category_health_fitness,33,33288,0.09913482335976928,False,True
+A,Entertainment,data_category_sensitive,117,33288,0.3514780100937275,False,True
+A,Entertainment,data_category_browsing_history,106,33288,0.31843306897380436,False,True
+B,All,tracking_declared,49293,82840,59.503862868179624,False,False
+B,All,data_category_identifiers,48486,82840,58.529695799130856,False,False
+B,All,data_category_diagnostics,27259,82840,32.905601158860456,False,False
+B,All,data_category_usage_data,37019,82840,44.687349106711736,False,False
+B,All,data_category_contact_info,36569,82840,44.144133268952196,False,False
+B,All,data_category_location,19696,82840,23.775953645581843,False,False
+B,All,data_category_user_content,21681,82840,26.172139063254466,False,False
+B,All,data_category_purchases,15508,82840,18.72042491549976,False,False
+B,All,data_category_financial_info,9316,82840,11.245774987928536,False,False
+B,All,data_category_other,7685,82840,9.276919362626751,False,False
+B,All,data_category_search_history,1659,82840,2.002655721873491,False,False
+B,All,data_category_contacts,1741,82840,2.10164171897634,False,False
+B,All,data_category_health_fitness,6579,82840,7.941815548044423,False,False
+B,All,data_category_sensitive,3446,82840,4.159826170931917,False,False
+B,All,data_category_browsing_history,372,82840,0.4490584258812168,False,True
+B,Games,tracking_declared,32560,35338,92.13877412417227,False,False
+B,Games,data_category_identifiers,19788,35338,55.996377836889465,False,False
+B,Games,data_category_diagnostics,12930,35338,36.58950704623918,False,False
+B,Games,data_category_usage_data,17441,35338,49.35480219593639,False,False
+B,Games,data_category_contact_info,3457,35338,9.782670213368046,False,False
+B,Games,data_category_location,10007,35338,28.317958005546437,False,False
+B,Games,data_category_user_content,3353,35338,9.488369460637275,False,False
+B,Games,data_category_purchases,7688,35338,21.755617182636257,False,False
+B,Games,data_category_financial_info,1064,35338,3.0109230856302,False,False
+B,Games,data_category_other,5903,35338,16.70439753240138,False,False
+B,Games,data_category_search_history,104,35338,0.2943007527307714,False,True
+B,Games,data_category_contacts,387,35338,1.095138377950082,False,False
+B,Games,data_category_health_fitness,10,35338,0.028298149301035712,False,True
+B,Games,data_category_sensitive,19,35338,0.05376648367196785,False,True
+B,Games,data_category_browsing_history,112,35338,0.31693927217159995,False,True
+B,Social Networking,tracking_declared,2626,8729,30.083629281704663,False,False
+B,Social Networking,data_category_identifiers,5459,8729,62.538664222705926,False,False
+B,Social Networking,data_category_diagnostics,1956,8729,22.408065070454807,False,False
+B,Social Networking,data_category_usage_data,3063,8729,35.08993011799748,False,False
+B,Social Networking,data_category_contact_info,6897,8729,79.01248711192576,False,False
+B,Social Networking,data_category_location,2417,8729,27.689311490434186,False,False
+B,Social Networking,data_category_user_content,4452,8729,51.002405773857255,False,False
+B,Social Networking,data_category_purchases,815,8729,9.33669377935617,False,False
+B,Social Networking,data_category_financial_info,422,8729,4.834459846488715,False,False
+B,Social Networking,data_category_other,348,8729,3.9867109634551494,False,False
+B,Social Networking,data_category_search_history,612,8729,7.0111123840073315,False,False
+B,Social Networking,data_category_contacts,589,8729,6.74762286630771,False,False
+B,Social Networking,data_category_health_fitness,111,8729,1.2716233245503494,False,False
+B,Social Networking,data_category_sensitive,560,8729,6.415396952686447,False,False
+B,Social Networking,data_category_browsing_history,83,8729,0.9508534769160271,False,True
+B,Health & Fitness,tracking_declared,5444,25546,21.310576998355906,False,False
+B,Health & Fitness,data_category_identifiers,16486,25546,64.53456509825413,False,False
+B,Health & Fitness,data_category_diagnostics,9618,25546,37.64972989900571,False,False
+B,Health & Fitness,data_category_usage_data,11418,25546,44.69584279339231,False,False
+B,Health & Fitness,data_category_contact_info,20739,25546,81.18296406482423,False,False
+B,Health & Fitness,data_category_location,4285,25546,16.77366319580365,False,False
+B,Health & Fitness,data_category_user_content,11498,25546,45.00900336647616,False,False
+B,Health & Fitness,data_category_purchases,5821,25546,22.786346199013543,False,False
+B,Health & Fitness,data_category_financial_info,7388,25546,28.92037892429343,False,False
+B,Health & Fitness,data_category_other,1070,25546,4.188522664996477,False,False
+B,Health & Fitness,data_category_search_history,583,25546,2.2821576763485476,False,False
+B,Health & Fitness,data_category_contacts,669,25546,2.6188052924136853,False,False
+B,Health & Fitness,data_category_health_fitness,6425,25546,25.150708525796603,False,False
+B,Health & Fitness,data_category_sensitive,2750,25546,10.764894699757301,False,False
+B,Health & Fitness,data_category_browsing_history,71,25546,0.27793000861191575,False,True
+B,Entertainment,tracking_declared,8663,13227,65.49482119906253,False,False
+B,Entertainment,data_category_identifiers,6753,13227,51.05466092084373,False,False
+B,Entertainment,data_category_diagnostics,2755,13227,20.82860814999622,False,False
+B,Entertainment,data_category_usage_data,5097,13227,38.53481515082785,False,False
+B,Entertainment,data_category_contact_info,5476,13227,41.400166326453466,False,False
+B,Entertainment,data_category_location,2987,13227,22.582596204732745,False,False
+B,Entertainment,data_category_user_content,2378,13227,17.978377561049367,False,False
+B,Entertainment,data_category_purchases,1184,13227,8.951387313827777,False,False
+B,Entertainment,data_category_financial_info,442,13227,3.341649656006653,False,False
+B,Entertainment,data_category_other,364,13227,2.7519467755348908,False,False
+B,Entertainment,data_category_search_history,360,13227,2.7217056021773645,False,False
+B,Entertainment,data_category_contacts,96,13227,0.7257881605806306,False,True
+B,Entertainment,data_category_health_fitness,33,13227,0.24948968019959175,False,True
+B,Entertainment,data_category_sensitive,117,13227,0.8845543207076435,False,True
+B,Entertainment,data_category_browsing_history,106,13227,0.8013910939744462,False,True
+I,All,tracking_declared,64233,172296,37.28061011282909,False,False
+I,All,data_category_identifiers,56865,172296,33.004248502576964,False,False
+I,All,data_category_diagnostics,32853,172296,19.06776709848168,False,False
+I,All,data_category_usage_data,44822,172296,26.014533129033754,False,False
+I,All,data_category_contact_info,39274,172296,22.794493197752704,False,False
+I,All,data_category_location,24378,172296,14.148906532943307,False,False
+I,All,data_category_user_content,24145,172296,14.013674142173933,False,False
+I,All,data_category_purchases,18521,172296,10.749524074847937,False,False
+I,All,data_category_financial_info,9761,172296,5.665250499141013,False,False
+I,All,data_category_other,9547,172296,5.541045642382876,False,False
+I,All,data_category_search_history,1785,172296,1.0360078005293216,False,False
+I,All,data_category_contacts,1995,172296,1.15789107117983,False,False
+I,All,data_category_health_fitness,6729,172296,3.905488229558434,False,False
+I,All,data_category_sensitive,3549,172296,2.0598272739935926,False,False
+I,All,data_category_browsing_history,444,172296,0.25769605794678924,False,True
+I,Games,tracking_declared,46952,79172,59.303794270701765,False,False
+I,Games,data_category_identifiers,27182,79172,34.33284494518264,False,False
+I,Games,data_category_diagnostics,18207,79172,22.996766533623,False,False
+I,Games,data_category_usage_data,24631,79172,31.110746223412317,False,False
+I,Games,data_category_contact_info,4970,79172,6.277471833476482,False,False
+I,Games,data_category_location,14339,79172,18.11120092962158,False,False
+I,Games,data_category_user_content,5080,79172,6.416409841863285,False,False
+I,Games,data_category_purchases,10444,79172,13.191532359925226,False,False
+I,Games,data_category_financial_info,1292,79172,1.631890062143182,False,False
+I,Games,data_category_other,7592,79172,9.589248724296468,False,False
+I,Games,data_category_search_history,167,79172,0.2109331581872379,False,True
+I,Games,data_category_contacts,558,79172,0.7047946243621482,False,True
+I,Games,data_category_health_fitness,65,79172,0.08209973222856566,False,True
+I,Games,data_category_sensitive,49,79172,0.06189056737230334,False,True
+I,Games,data_category_browsing_history,169,79172,0.2134593037942707,False,True
+I,Social Networking,tracking_declared,3257,17679,18.422987725550087,False,False
+I,Social Networking,data_category_identifiers,6524,17679,36.90253973641043,False,False
+I,Social Networking,data_category_diagnostics,2321,17679,13.12857062051021,False,False
+I,Social Networking,data_category_usage_data,3739,17679,21.149386277504384,False,False
+I,Social Networking,data_category_contact_info,8064,17679,45.61343967418971,False,False
+I,Social Networking,data_category_location,2798,17679,15.826687029809378,False,False
+I,Social Networking,data_category_user_content,5234,17679,29.60574693138752,False,False
+I,Social Networking,data_category_purchases,1136,17679,6.42570281124498,False,False
+I,Social Networking,data_category_financial_info,630,17679,3.5635499745460715,False,False
+I,Social Networking,data_category_other,539,17679,3.04881497822275,False,False
+I,Social Networking,data_category_search_history,676,17679,3.823745686973245,False,False
+I,Social Networking,data_category_contacts,680,17679,3.8463714010973473,False,False
+I,Social Networking,data_category_health_fitness,194,17679,1.097347135018949,False,False
+I,Social Networking,data_category_sensitive,641,17679,3.625770688387352,False,False
+I,Social Networking,data_category_browsing_history,97,17679,0.5486735675094745,False,True
+I,Health & Fitness,tracking_declared,5716,43467,13.150205903328962,False,False
+I,Health & Fitness,data_category_identifiers,17048,43467,39.22055812455426,False,False
+I,Health & Fitness,data_category_diagnostics,9797,43467,22.53893758483447,False,False
+I,Health & Fitness,data_category_usage_data,11797,43467,27.140129293487014,False,False
+I,Health & Fitness,data_category_contact_info,21365,43467,49.15223042768077,False,False
+I,Health & Fitness,data_category_location,4453,43467,10.244553339314882,False,False
+I,Health & Fitness,data_category_user_content,11890,43467,27.354084707939357,False,False
+I,Health & Fitness,data_category_purchases,6007,43467,13.819679296937906,False,False
+I,Health & Fitness,data_category_financial_info,7537,43467,17.3395909540571,False,False
+I,Health & Fitness,data_category_other,1215,43467,2.7952239630064186,False,False
+I,Health & Fitness,data_category_search_history,596,43467,1.3711551291784572,False,False
+I,Health & Fitness,data_category_contacts,689,43467,1.5851105436308004,False,False
+I,Health & Fitness,data_category_health_fitness,6567,43467,15.108012975360618,False,False
+I,Health & Fitness,data_category_sensitive,2774,43467,6.381852899901074,False,False
+I,Health & Fitness,data_category_browsing_history,78,43467,0.1794464766374491,False,True
+I,Entertainment,tracking_declared,23248,58204,39.94227200879665,False,False
+I,Entertainment,data_category_identifiers,14490,58204,24.895196206446293,False,False
+I,Entertainment,data_category_diagnostics,8122,58204,13.95436739742973,False,False
+I,Entertainment,data_category_usage_data,12458,58204,21.404027214624424,False,False
+I,Entertainment,data_category_contact_info,7580,58204,13.023159920280394,False,False
+I,Entertainment,data_category_location,7470,58204,12.834169472888462,False,False
+I,Entertainment,data_category_user_content,4405,58204,7.568208370558724,False,False
+I,Entertainment,data_category_purchases,3947,58204,6.781320871417772,False,False
+I,Entertainment,data_category_financial_info,747,58204,1.2834169472888461,False,False
+I,Entertainment,data_category_other,2063,58204,3.5444299360868667,False,False
+I,Entertainment,data_category_search_history,472,58204,0.8109408288090165,False,True
+I,Entertainment,data_category_contacts,322,58204,0.5532265823654732,False,True
+I,Entertainment,data_category_health_fitness,53,58204,0.09105903374338534,False,True
+I,Entertainment,data_category_sensitive,188,58204,0.3230018555425744,False,True
+I,Entertainment,data_category_browsing_history,172,58204,0.29551233592192977,False,True

@@ -1,0 +1,4 @@
+-r requirements.txt
+scipy==1.18.1
+scikit-learn==1.7.2
+threadpoolctl==3.8.0

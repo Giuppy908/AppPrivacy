@@ -1,0 +1,56 @@
+{
+  "cohorts": [
+    {
+      "scope": "A",
+      "n": 146070,
+      "zero": 63230,
+      "dnc": 44238,
+      "other_zero": 18992,
+      "positive": 82840,
+      "distinct": 1939,
+      "duplicate_excess": 144131,
+      "apps_in_repeated": 145226,
+      "repeated_profiles": 1095,
+      "sparsity": 0.8693279477875904,
+      "top5_share": 0.6549325665776683
+    },
+    {
+      "scope": "B",
+      "n": 82840,
+      "zero": 0,
+      "dnc": 0,
+      "other_zero": 0,
+      "positive": 82840,
+      "distinct": 1938,
+      "duplicate_excess": 80902,
+      "apps_in_repeated": 81996,
+      "repeated_profiles": 1094,
+      "sparsity": 0.769588765491711,
+      "top5_share": 0.42108884596813134
+    },
+    {
+      "scope": "I",
+      "n": 172296,
+      "zero": 72676,
+      "dnc": 50048,
+      "other_zero": 22628,
+      "positive": 99620,
+      "distinct": 2030,
+      "duplicate_excess": 170266,
+      "apps_in_repeated": 171424,
+      "repeated_profiles": 1158,
+      "sparsity": 0.8688686910897525,
+      "top5_share": 0.6623485165064772
+    }
+  ],
+  "database_target_label_status": {
+    "analyzable": 172296,
+    "unobserved": 240517
+  },
+  "genres": {
+    "Games": 55486,
+    "Social Networking": 15199,
+    "Health & Fitness": 42097,
+    "Entertainment": 33288
+  }
+}

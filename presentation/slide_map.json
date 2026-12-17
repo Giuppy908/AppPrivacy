@@ -1,0 +1,184 @@
+[
+  {
+    "page": 1,
+    "id": "cover",
+    "part": "Main",
+    "title": "What Do Our Apps Say They Collect?",
+    "figure": null
+  },
+  {
+    "page": 2,
+    "id": "trackingDefinition",
+    "part": "Main",
+    "title": "What does tracking mean?",
+    "figure": null
+  },
+  {
+    "page": 3,
+    "id": "label",
+    "part": "Main",
+    "title": "Three declaration sections can coexist",
+    "figure": null
+  },
+  {
+    "page": 4,
+    "id": "questions",
+    "part": "Main",
+    "title": "Four comparisons and an exploratory question",
+    "figure": null
+  },
+  {
+    "page": 5,
+    "id": "population",
+    "part": "Main",
+    "title": "From the App Store to the analysis cohort",
+    "figure": "figures/population.svg"
+  },
+  {
+    "page": 6,
+    "id": "overlap",
+    "part": "Main",
+    "title": "Games and Entertainment dominate overlap",
+    "figure": "figures/overlap.svg"
+  },
+  {
+    "page": 7,
+    "id": "membership",
+    "part": "Main",
+    "title": "Can one snapshot tell two stories about tracking?",
+    "figure": null
+  },
+  {
+    "page": 8,
+    "id": "coverage",
+    "part": "Main",
+    "title": "Fewer than half have analyzable labels",
+    "figure": "figures/coverage.pdf"
+  },
+  {
+    "page": 9,
+    "id": "tracking",
+    "part": "Main",
+    "title": "Games lead in declared tracking",
+    "figure": "figures/tracking.pdf"
+  },
+  {
+    "page": 10,
+    "id": "ranking",
+    "part": "Main",
+    "title": "The ranking holds across both rules",
+    "figure": "figures/sensitivity.svg"
+  },
+  {
+    "page": 11,
+    "id": "waterfall",
+    "part": "Main",
+    "title": "Games overlap drives the Entertainment shift",
+    "figure": "figures/waterfall.pdf"
+  },
+  {
+    "page": 12,
+    "id": "bounds",
+    "part": "Main",
+    "title": "Missing labels leave wide bounds",
+    "figure": "figures/bounds.pdf"
+  },
+  {
+    "page": 13,
+    "id": "streaming",
+    "part": "Main",
+    "title": "Prime Video and Disney+ disclosures differ",
+    "figure": null
+  },
+  {
+    "page": 14,
+    "id": "linked",
+    "part": "Main",
+    "title": "Linked profiles differ across genres",
+    "figure": "figures/linked_heatmap.pdf"
+  },
+  {
+    "page": 15,
+    "id": "distributions",
+    "part": "Main",
+    "title": "The same median can hide a wider spread",
+    "figure": "figures/distributions.svg"
+  },
+  {
+    "page": 16,
+    "id": "pca",
+    "part": "Main",
+    "title": "Privacy profiles overlap in the PCA plane",
+    "figure": "figures/pca_dual.svg"
+  },
+  {
+    "page": 17,
+    "id": "clusters",
+    "part": "Main",
+    "title": "Similar tracking can hide different linked types",
+    "figure": "figures/cluster_heatmap.svg"
+  },
+  {
+    "page": 18,
+    "id": "composition",
+    "part": "Main",
+    "title": "Every cluster spans the four genres",
+    "figure": "figures/alluvial.svg"
+  },
+  {
+    "page": 19,
+    "id": "conclusion",
+    "part": "Main",
+    "title": "What the data reveal - and what they cannot",
+    "figure": null
+  },
+  {
+    "page": 20,
+    "id": "thanks",
+    "part": "Main",
+    "title": "Thank you.",
+    "figure": null
+  },
+  {
+    "page": 21,
+    "id": "weights",
+    "part": "A1",
+    "title": "How each subgroup contributes to increased tracking",
+    "figure": "figures/weighted_contributions.svg"
+  },
+  {
+    "page": 22,
+    "id": "allLinked",
+    "part": "A2",
+    "title": "All fourteen linked types",
+    "figure": "figures/linked_heatmap_full.svg"
+  },
+  {
+    "page": 23,
+    "id": "ecdf",
+    "part": "A3",
+    "title": "Entertainment has the widest ECDF gap",
+    "figure": "figures/ecdf.svg"
+  },
+  {
+    "page": 24,
+    "id": "diagnostics",
+    "part": "A4",
+    "title": "Clustering results depend on modeling choices",
+    "figure": "figures/model_diagnostics.pdf"
+  },
+  {
+    "page": 25,
+    "id": "allFeatures",
+    "part": "A5",
+    "title": "All fifteen disclosure features by cluster",
+    "figure": "figures/cluster_heatmap_full.svg"
+  },
+  {
+    "page": 26,
+    "id": "sources",
+    "part": "A6",
+    "title": "Sources and reproducibility",
+    "figure": null
+  }
+]

@@ -1,0 +1,34 @@
+{
+  "input_sha256": {
+    "data/raw/apps.csv": "b84b59bd99fdcb902e0a345e29b11f2279f570e985e478b5b1da534bf1f7f0fe",
+    "data/raw/app_genre.csv": "264777bf6d240c607a8cc77872488a7fce990b3bb2d4b9c3c698e76c0bc00d26",
+    "data/raw/app_store_labels.csv": "f3b6ed5dba29c8f43fafa5280fba39a81e808d57ee9643d6c591f10a0b390e4a",
+    "data/raw/app-to-policy.csv": "95624b91546f331a34d0dc0716fbc196c83e903c8bf1fad7fb2e971b53a7f1ac",
+    "data/processed/base_privacy.sqlite": "6304c1e3799ea38f0d14df71688acd6820e654df4a5a13b68beae51061700296",
+    "presentation/AppPrivacy.pptx": "d902463190f5195c79ccb4aca75f654ee5c152005060c33dee6215a455dd8a85",
+    "presentation/AppPrivacy.pdf": "6fe7fba28bfb52711c6cd48545a58d91d9c500345f5f3cb80098c49218e92ec5"
+  },
+  "result_sha256": {
+    "algorithm_comparison.csv": "1a81d81910c4bd1e138c94dd9d1dc26e68b9ff353c97f458e5ca09c5b83441d1",
+    "assignments.csv": "0e910c727cef25c871086c9a75d3e94a308271433972688cafe4f7daa9be2526",
+    "binary_profiles.csv": "c342dcb542086d2924deaee38133bf14ffbaacdd402138bf0c57fc75ec1eb9be",
+    "cluster_genres.csv": "c4dc1090ba4b03f7b9626f57ff8689acee99b2fc89e3ccbc58e87d332f2c4eff",
+    "cluster_heatmap.csv": "0a6f2439292bedc6dbedbd921ad8766b55a630871e06cb297ffbffec90a28bd0",
+    "cluster_linked_distribution.csv": "e32481d8d3b8eaec1033c974f27a7611c54f7ea877973faf9b200acbd5950cbd",
+    "cluster_profiles.csv": "801fd0c1bd1eadc2ac7dbd03db343f35ab9af96e1310695436147a0a5940e0bf",
+    "cluster_top_profiles.csv": "64ca2820747035535775805ad6f989badd2c7319eaf449f615062d12685e499c",
+    "configuration.json": "9eb559a4df893373f92d708f11bb45baaf6b8417421e5085b3c3952becb274c7",
+    "feature_phi.csv": "c72b6277e9808024561b37174cdb89cdd2785801eb6a0cc4ee57cbc825799002",
+    "feature_statistics.csv": "f0b5c7a8c87df460454dab6d7187ea8c8d235881cede9017a93f13f060c25aa6",
+    "inclusive_centroid_match.csv": "46d2429e2ca54b7ab1ee6585a384be0139ad750ada251ea48a17757359ca632c",
+    "inclusive_projection.csv": "52ccd9074aa94aa8ac969bc469796399836b9c2f75aa45b89800ec0d7b38bb90",
+    "pca_coordinates.csv": "1425a4d3499269c4abc156b212d3097537ac75367f5d8a28d680c6232927b280",
+    "pca_loadings.csv": "12a8811cfe302117e49d4146a0ddc464dba47a86316844fbaa6317d714b9b12f",
+    "pca_variance.csv": "ca1a206b109399638a854839cb21012048a1cbbd1dfe05a86ec4384d61fa224e",
+    "population.json": "cb1c60ef4ea68642ded7c49754d6ae6128989a75e79262fb2851a10c43005073",
+    "sensitivity.json": "0a42688a48749135e32cfc5dceaf56be6a6c6ced1015233b25a91c6f2acd95d5",
+    "sensitivity_profile_matches.csv": "741ef7a2f7d3876108094e74961e0e203d12bb4185c210f649fef7080af4f492",
+    "tsne_diagnostics.json": "2900d11005d7f3b0e54649c3b2b4661d1358ce9b27c62c2ea891cdeaa31d9596",
+    "validation_metrics.json": "dfd36bea342b8e6dc559bd31b3e655179da38aa5f3d3ed4656a31f24b72b106d"
+  }
+}

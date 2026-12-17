@@ -1,0 +1,161 @@
+{
+  "source_revision": "8d07b6a42ad85939b6ae22e094c1b32058fdce55",
+  "source_sha256": {
+    "apps.csv": "b84b59bd99fdcb902e0a345e29b11f2279f570e985e478b5b1da534bf1f7f0fe",
+    "app_genre.csv": "264777bf6d240c607a8cc77872488a7fce990b3bb2d4b9c3c698e76c0bc00d26",
+    "app_store_labels.csv": "f3b6ed5dba29c8f43fafa5280fba39a81e808d57ee9643d6c591f10a0b390e4a",
+    "app-to-policy.csv": "95624b91546f331a34d0dc0716fbc196c83e903c8bf1fad7fb2e971b53a7f1ac"
+  },
+  "population": {
+    "target_0": 826780,
+    "target_1": 346140,
+    "target_2": 66673
+  },
+  "unique_ios_apps": 1239593,
+  "unique_target_apps": 412813,
+  "inclusive_memberships": 479486,
+  "linked_tally": {
+    "valid_linked_rows": 637454,
+    "linked_rows_without_type": 0
+  },
+  "data_type_count": 14,
+  "phase1_counts_match": true,
+  "streaming_snapshot": [
+    {
+      "app": {
+        "app_id": 545519333,
+        "app_table_id": 130813836,
+        "app_name": "Amazon Prime Video",
+        "app_url": "https://apps.apple.com/us/app/amazon-prime-video/id545519333",
+        "insert_timestamp": "2024-01-12 06:08:23",
+        "chart_genre_code": 6016,
+        "chart_genre_name": "Entertainment",
+        "privacy_policy_url": "https://www.primevideo.com/ww-av-legal-home",
+        "source_records": 1,
+        "target_genre_count": 1,
+        "label_rows": 42,
+        "invalid_label_rows": 0,
+        "label_status": "analyzable",
+        "tracking_declared": 0,
+        "data_not_collected": 0
+      },
+      "case": "Prime Video",
+      "policy": {
+        "app_table_id": 130813836,
+        "app_store_id": 545519333,
+        "privacy_policy_url": "https://www.primevideo.com/ww-av-legal-home",
+        "privacy_policy_index": 332845,
+        "url_matches_metadata": true
+      },
+      "label_types": [
+        {
+          "type": "Data Used to Track You",
+          "data_categories": {},
+          "purposes": {}
+        },
+        {
+          "type": "Data Linked to You",
+          "data_categories": {
+            "identifiers": 6,
+            "diagnostics": 3,
+            "usage_data": 6,
+            "contact_info": 4,
+            "location": 2,
+            "user_content": 3,
+            "purchases": 5,
+            "financial_info": 3,
+            "other": 5,
+            "search_history": 5
+          },
+          "purposes": {
+            "app_functionality": 10,
+            "analytics": 10,
+            "product_personalization": 5,
+            "third_party_advertising": 3,
+            "developer_advertising_marketing": 5,
+            "other": 9
+          }
+        },
+        {
+          "type": "Data Not Linked to You",
+          "data_categories": {},
+          "purposes": {}
+        },
+        {
+          "type": "Data Not Collected",
+          "data_categories": {},
+          "purposes": {}
+        }
+      ]
+    },
+    {
+      "app": {
+        "app_id": 1446075923,
+        "app_table_id": 130901045,
+        "app_name": "Disney+",
+        "app_url": "https://apps.apple.com/us/app/disney/id1446075923",
+        "insert_timestamp": "2024-01-12 09:53:35",
+        "chart_genre_code": 6016,
+        "chart_genre_name": "Entertainment",
+        "privacy_policy_url": "https://privacy.thewaltdisneycompany.com/en/current-privacy-policy/",
+        "source_records": 1,
+        "target_genre_count": 1,
+        "label_rows": 27,
+        "invalid_label_rows": 0,
+        "label_status": "analyzable",
+        "tracking_declared": 1,
+        "data_not_collected": 0
+      },
+      "case": "Disney+",
+      "policy": {
+        "app_table_id": 130901045,
+        "app_store_id": 1446075923,
+        "privacy_policy_url": "https://privacy.thewaltdisneycompany.com/en/current-privacy-policy/",
+        "privacy_policy_index": 101168,
+        "url_matches_metadata": true
+      },
+      "label_types": [
+        {
+          "type": "Data Used to Track You",
+          "data_categories": {
+            "usage_data": 1
+          },
+          "purposes": {}
+        },
+        {
+          "type": "Data Linked to You",
+          "data_categories": {
+            "identifiers": 4,
+            "usage_data": 5,
+            "contact_info": 4,
+            "location": 4,
+            "purchases": 4,
+            "search_history": 3
+          },
+          "purposes": {
+            "app_functionality": 6,
+            "analytics": 6,
+            "product_personalization": 6,
+            "third_party_advertising": 1,
+            "developer_advertising_marketing": 5
+          }
+        },
+        {
+          "type": "Data Not Linked to You",
+          "data_categories": {
+            "diagnostics": 2
+          },
+          "purposes": {
+            "app_functionality": 1,
+            "analytics": 1
+          }
+        },
+        {
+          "type": "Data Not Collected",
+          "data_categories": {},
+          "purposes": {}
+        }
+      ]
+    }
+  ]
+}

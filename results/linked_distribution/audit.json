@@ -1,0 +1,27 @@
+{
+  "revision": "8d07b6a42ad85939b6ae22e094c1b32058fdce55",
+  "taxonomy": [
+    "identifiers",
+    "diagnostics",
+    "usage_data",
+    "contact_info",
+    "location",
+    "user_content",
+    "purchases",
+    "financial_info",
+    "other",
+    "search_history",
+    "contacts",
+    "health_fitness",
+    "sensitive",
+    "browsing_history"
+  ],
+  "eligible_state": "analyzable",
+  "quartile_method": "smallest count with empirical CDF >= p",
+  "checks": [
+    "raw hashes",
+    "cohort counts",
+    "profile bins",
+    "sum of linked marginals"
+  ]
+}

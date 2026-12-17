@@ -1,0 +1,742 @@
+[
+  {
+    "scope": "A",
+    "method": "K-Means",
+    "setting": "2",
+    "inertia": 143329.237084657,
+    "iterations": 7,
+    "iteration_limit_hit": false,
+    "initial_ari": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "resample_ari": [
+      1.0,
+      0.9999717277992718,
+      0.9999717277992718,
+      1.0,
+      0.9999434561049321
+    ],
+    "clusters": 2,
+    "n_apps": 146070,
+    "minimum_share": 0.28949818580132813,
+    "largest_share": 0.7105018141986719,
+    "silhouette_euclidean": 0.5033058062362743,
+    "silhouette_jaccard": 0.381365921208666,
+    "db_euclidean": 1.261410998360897,
+    "ch_euclidean": 1089.4842467142296
+  },
+  {
+    "scope": "A",
+    "method": "K-Means",
+    "setting": "3",
+    "inertia": 117989.75619736771,
+    "iterations": 8,
+    "iteration_limit_hit": false,
+    "initial_ari": [
+      0.45881422116869114,
+      0.45881422116869114,
+      1.0,
+      0.7816904212931002,
+      1.0
+    ],
+    "resample_ari": [
+      0.999945171452891,
+      0.9999388716281884,
+      0.999973799860883,
+      0.9999476031239866,
+      0.9997293574353362
+    ],
+    "clusters": 3,
+    "n_apps": 146070,
+    "minimum_share": 0.13141644417060314,
+    "largest_share": 0.6814130211542411,
+    "silhouette_euclidean": 0.5188124767108834,
+    "silhouette_jaccard": 0.3580499832868918,
+    "db_euclidean": 1.4280314431260377,
+    "ch_euclidean": 874.734693387722
+  },
+  {
+    "scope": "A",
+    "method": "K-Means",
+    "setting": "4",
+    "inertia": 97560.8443142359,
+    "iterations": 7,
+    "iteration_limit_hit": false,
+    "initial_ari": [
+      0.9845691318528984,
+      0.9501605473860553,
+      0.5230424414103485,
+      0.767616096264701,
+      1.0
+    ],
+    "resample_ari": [
+      0.9997395210697366,
+      0.9997543664776969,
+      0.9997767176021596,
+      0.9805401576365407,
+      0.9997767176021596
+    ],
+    "clusters": 4,
+    "n_apps": 146070,
+    "minimum_share": 0.12896556445539809,
+    "largest_share": 0.5053878277538166,
+    "silhouette_euclidean": 0.5350651853217088,
+    "silhouette_jaccard": 0.5604613225015953,
+    "db_euclidean": 1.2718067221860767,
+    "ch_euclidean": 842.2439800500917
+  },
+  {
+    "scope": "A",
+    "method": "K-Means",
+    "setting": "5",
+    "inertia": 87270.4897536447,
+    "iterations": 6,
+    "iteration_limit_hit": false,
+    "initial_ari": [
+      0.8193359075976403,
+      0.9542091795377118,
+      0.6357976000119634,
+      0.9542091795377118,
+      0.8088196997436861
+    ],
+    "resample_ari": [
+      0.9999413245241497,
+      0.9401585475237827,
+      0.9542174368385439,
+      0.9392601630706728,
+      0.954753265938158
+    ],
+    "clusters": 5,
+    "n_apps": 146070,
+    "minimum_share": 0.10160197165742452,
+    "largest_share": 0.45107825015403574,
+    "silhouette_euclidean": 0.5704362771844323,
+    "silhouette_jaccard": 0.6265704096141629,
+    "db_euclidean": 1.354662202460279,
+    "ch_euclidean": 764.9668656448619
+  },
+  {
+    "scope": "A",
+    "method": "K-Means",
+    "setting": "6",
+    "inertia": 80574.02913221397,
+    "iterations": 6,
+    "iteration_limit_hit": false,
+    "initial_ari": [
+      0.8164184702731416,
+      0.9973916619771587,
+      0.60262165633404,
+      0.9966019528780925,
+      0.8158055813254815
+    ],
+    "resample_ari": [
+      0.9158577354114615,
+      0.9829554811312562,
+      0.9359883648129186,
+      0.9296242624487955,
+      0.9770006184812258
+    ],
+    "clusters": 6,
+    "n_apps": 146070,
+    "minimum_share": 0.04041897720271103,
+    "largest_share": 0.4501334976381187,
+    "silhouette_euclidean": 0.5723961817731452,
+    "silhouette_jaccard": 0.6086528533996997,
+    "db_euclidean": 1.359794613630372,
+    "ch_euclidean": 696.1777470794281
+  },
+  {
+    "scope": "A",
+    "method": "K-Means",
+    "setting": "7",
+    "inertia": 74800.76671325891,
+    "iterations": 8,
+    "iteration_limit_hit": false,
+    "initial_ari": [
+      0.8223598569366574,
+      0.9002962207441465,
+      0.9411730968857484,
+      0.9327366256831657,
+      0.9793856632221289
+    ],
+    "resample_ari": [
+      0.9365466041419039,
+      0.9740176106511432,
+      0.9491914060630595,
+      0.9629600393478651,
+      0.9509437774326263
+    ],
+    "clusters": 7,
+    "n_apps": 146070,
+    "minimum_share": 0.04851783391524612,
+    "largest_share": 0.4489559800095844,
+    "silhouette_euclidean": 0.5822054613985632,
+    "silhouette_jaccard": 0.6087150529768639,
+    "db_euclidean": 1.4882605959135373,
+    "ch_euclidean": 654.1197556849871
+  },
+  {
+    "scope": "A",
+    "method": "K-Means",
+    "setting": "8",
+    "inertia": 69819.86782462653,
+    "iterations": 5,
+    "iteration_limit_hit": false,
+    "initial_ari": [
+      0.8467800865654155,
+      0.8917003267836191,
+      0.9640061454073776,
+      0.9606572758625379,
+      0.9049057497624696
+    ],
+    "resample_ari": [
+      0.9134381495960662,
+      0.9247370716783071,
+      0.9667178479460584,
+      0.951935439271575,
+      0.935395538122232
+    ],
+    "clusters": 8,
+    "n_apps": 146070,
+    "minimum_share": 0.039433148490449786,
+    "largest_share": 0.4488327514205518,
+    "silhouette_euclidean": 0.5962403113245021,
+    "silhouette_jaccard": 0.6212692413725084,
+    "db_euclidean": 1.5035033394732822,
+    "ch_euclidean": 618.7119742249336
+  },
+  {
+    "scope": "A",
+    "method": "K-Means",
+    "setting": "9",
+    "inertia": 64782.98687146452,
+    "iterations": 9,
+    "iteration_limit_hit": false,
+    "initial_ari": [
+      0.8222606940681723,
+      0.9393033411035319,
+      0.9487157694857886,
+      0.9018450398884161,
+      0.9403752404861498
+    ],
+    "resample_ari": [
+      0.9725440542649747,
+      0.9807555987560094,
+      0.9330773592732926,
+      0.9440577354319317,
+      0.951682828672505
+    ],
+    "clusters": 9,
+    "n_apps": 146070,
+    "minimum_share": 0.03660573697542274,
+    "largest_share": 0.447182857534059,
+    "silhouette_euclidean": 0.6294090801938047,
+    "silhouette_jaccard": 0.6530611316322711,
+    "db_euclidean": 1.4450830935940064,
+    "ch_euclidean": 604.4064620975987
+  },
+  {
+    "scope": "A",
+    "method": "Jaccard medoids",
+    "setting": "4",
+    "cost_jaccard": 28886.291017316016,
+    "iterations": 3,
+    "iteration_limit_hit": false,
+    "initial_ari": [
+      0.9925293168181312,
+      1.0,
+      0.9930070155745883,
+      0.9274566431367752
+    ],
+    "clusters": 4,
+    "n_apps": 146070,
+    "minimum_share": 0.1481002259190799,
+    "largest_share": 0.4328746491408229,
+    "silhouette_euclidean": 0.5441782462311965,
+    "silhouette_jaccard": 0.6406013541454493,
+    "db_euclidean": 1.3752320745312256,
+    "ch_euclidean": 694.3704547006174
+  },
+  {
+    "scope": "A",
+    "method": "Jaccard medoids",
+    "setting": "5",
+    "cost_jaccard": 24370.310847485845,
+    "iterations": 4,
+    "iteration_limit_hit": false,
+    "initial_ari": [
+      0.9134474247788503,
+      0.9862227889342353,
+      0.9345173410166104,
+      0.9461203924859257
+    ],
+    "clusters": 5,
+    "n_apps": 146070,
+    "minimum_share": 0.07318408981994934,
+    "largest_share": 0.4328746491408229,
+    "silhouette_euclidean": 0.5712892872133989,
+    "silhouette_jaccard": 0.6509622324856202,
+    "db_euclidean": 1.4363120646114445,
+    "ch_euclidean": 622.7205185887295
+  },
+  {
+    "scope": "A",
+    "method": "Jaccard medoids",
+    "setting": "6",
+    "cost_jaccard": 21822.391872016873,
+    "iterations": 3,
+    "iteration_limit_hit": false,
+    "initial_ari": [
+      0.8613962989287305,
+      0.920888992178471,
+      0.9084441889117784,
+      0.9311302401572817
+    ],
+    "clusters": 6,
+    "n_apps": 146070,
+    "minimum_share": 0.05647292394057644,
+    "largest_share": 0.4328746491408229,
+    "silhouette_euclidean": 0.5909327071276125,
+    "silhouette_jaccard": 0.6613080499521382,
+    "db_euclidean": 1.3594221664823312,
+    "ch_euclidean": 595.6111769119672
+  },
+  {
+    "scope": "A",
+    "method": "Mean Shift sample",
+    "setting": "1.01",
+    "fit_n": 1200,
+    "cluster_counts_from_fit": [
+      51,
+      52,
+      58
+    ],
+    "iterations": 6,
+    "iteration_limit_hit": false,
+    "resample_ari": [
+      0.8597816912629138,
+      0.9565751330612657
+    ],
+    "clusters": 51,
+    "n_apps": 146070,
+    "minimum_share": 6.84603272403642e-05,
+    "largest_share": 0.6039638529472171,
+    "silhouette_euclidean": 0.5506047600794063,
+    "silhouette_jaccard": 0.4124179130556896,
+    "db_euclidean": 1.1953820664866346,
+    "ch_euclidean": 132.0268278834605
+  },
+  {
+    "scope": "A",
+    "method": "Mean Shift sample",
+    "setting": "1.42",
+    "fit_n": 1200,
+    "cluster_counts_from_fit": [
+      7,
+      11,
+      9
+    ],
+    "iterations": 13,
+    "iteration_limit_hit": false,
+    "resample_ari": [
+      0.7158505985599175,
+      0.7901536531115976
+    ],
+    "clusters": 7,
+    "n_apps": 146070,
+    "minimum_share": 0.0013555144793592113,
+    "largest_share": 0.6520161566372287,
+    "silhouette_euclidean": 0.4913469912045603,
+    "silhouette_jaccard": 0.31354722438504423,
+    "db_euclidean": 1.6867792911046433,
+    "ch_euclidean": 318.06612273449156
+  },
+  {
+    "scope": "A",
+    "method": "Mean Shift sample",
+    "setting": "2.01",
+    "fit_n": 1200,
+    "cluster_counts_from_fit": [
+      1,
+      1,
+      1
+    ],
+    "iterations": 7,
+    "iteration_limit_hit": false,
+    "resample_ari": [
+      1.0,
+      1.0
+    ],
+    "clusters": 1,
+    "n_apps": 146070,
+    "minimum_share": 1.0,
+    "largest_share": 1.0,
+    "silhouette_euclidean": null,
+    "silhouette_jaccard": null,
+    "db_euclidean": null,
+    "ch_euclidean": null
+  },
+  {
+    "scope": "B",
+    "method": "K-Means",
+    "setting": "2",
+    "inertia": 127819.4618565158,
+    "iterations": 8,
+    "iteration_limit_hit": false,
+    "initial_ari": [
+      0.8802004075386883,
+      0.8208090834765354,
+      0.9266880577820611,
+      1.0,
+      0.05913591568080825
+    ],
+    "resample_ari": [
+      0.9998551143930674,
+      1.0,
+      1.0,
+      1.0,
+      0.9998551143930674
+    ],
+    "clusters": 2,
+    "n_apps": 82840,
+    "minimum_share": 0.4392563978754225,
+    "largest_share": 0.5607436021245775,
+    "silhouette_euclidean": 0.28309821367440074,
+    "silhouette_jaccard": 0.25840442141706155,
+    "db_euclidean": 1.6700506050724246,
+    "ch_euclidean": 666.3640434104273
+  },
+  {
+    "scope": "B",
+    "method": "K-Means",
+    "setting": "3",
+    "inertia": 103008.48845019062,
+    "iterations": 5,
+    "iteration_limit_hit": false,
+    "initial_ari": [
+      0.9953205176073886,
+      0.9953205176073886,
+      0.4496563158824295,
+      0.9606487007567476,
+      0.8604216072012544
+    ],
+    "resample_ari": [
+      0.999464185763961,
+      0.9999708802931111,
+      0.9930883076554902,
+      1.0,
+      0.9992895573589531
+    ],
+    "clusters": 3,
+    "n_apps": 82840,
+    "minimum_share": 0.22869386769676484,
+    "largest_share": 0.44619748913568325,
+    "silhouette_euclidean": 0.30339127134229743,
+    "silhouette_jaccard": 0.27662512502761477,
+    "db_euclidean": 1.5063853903174842,
+    "ch_euclidean": 642.1130454616524
+  },
+  {
+    "scope": "B",
+    "method": "K-Means",
+    "setting": "4",
+    "inertia": 87859.06054561144,
+    "iterations": 9,
+    "iteration_limit_hit": false,
+    "initial_ari": [
+      0.6312377343564398,
+      1.0,
+      0.9637944355620829,
+      0.9356398119016374,
+      0.5282516375453058
+    ],
+    "resample_ari": [
+      0.9966588036220099,
+      0.9621863787927183,
+      0.9988950820442852,
+      0.9967673205666906,
+      0.9756080442575308
+    ],
+    "clusters": 4,
+    "n_apps": 82840,
+    "minimum_share": 0.20217286335103815,
+    "largest_share": 0.32428778367938194,
+    "silhouette_euclidean": 0.32952959242444585,
+    "silhouette_jaccard": 0.3536491734791464,
+    "db_euclidean": 1.5573337772778681,
+    "ch_euclidean": 615.5700678245049
+  },
+  {
+    "scope": "B",
+    "method": "K-Means",
+    "setting": "5",
+    "inertia": 81999.8605468421,
+    "iterations": 7,
+    "iteration_limit_hit": false,
+    "initial_ari": [
+      0.7660403267031232,
+      0.5107592239060507,
+      0.8509163933118642,
+      0.8809471730007149,
+      0.5065288574014757
+    ],
+    "resample_ari": [
+      0.8769600348471683,
+      0.906586885735246,
+      0.8634060211463724,
+      0.738116115294954,
+      0.9515305808205591
+    ],
+    "clusters": 5,
+    "n_apps": 82840,
+    "minimum_share": 0.06968855625301787,
+    "largest_share": 0.34216562047320137,
+    "silhouette_euclidean": 0.3377451475229758,
+    "silhouette_jaccard": 0.32819999869720956,
+    "db_euclidean": 1.476446702102222,
+    "ch_euclidean": 539.8138696675481
+  },
+  {
+    "scope": "B",
+    "method": "K-Means",
+    "setting": "6",
+    "inertia": 76263.99181477843,
+    "iterations": 10,
+    "iteration_limit_hit": false,
+    "initial_ari": [
+      0.8255519717973103,
+      0.7772209984802718,
+      0.8955071981876903,
+      0.8082971800131761,
+      0.5640076874752384
+    ],
+    "resample_ari": [
+      0.8783900824936014,
+      0.8524041313523432,
+      0.8689855664906916,
+      0.8361852038434844,
+      0.6950380252427284
+    ],
+    "clusters": 6,
+    "n_apps": 82840,
+    "minimum_share": 0.09118783196523418,
+    "largest_share": 0.321112988894254,
+    "silhouette_euclidean": 0.34190065282812027,
+    "silhouette_jaccard": 0.3300542684331808,
+    "db_euclidean": 1.6821437477803876,
+    "ch_euclidean": 493.1862328467099
+  },
+  {
+    "scope": "B",
+    "method": "K-Means",
+    "setting": "7",
+    "inertia": 70813.597521938,
+    "iterations": 20,
+    "iteration_limit_hit": false,
+    "initial_ari": [
+      0.7061811252493706,
+      0.7168540764019206,
+      0.7556588223109447,
+      0.7329766924669643,
+      0.7345845127337625
+    ],
+    "resample_ari": [
+      0.9534154052086994,
+      0.934020320887927,
+      0.6752991950474613,
+      0.6240551140702195,
+      0.7752047551613931
+    ],
+    "clusters": 7,
+    "n_apps": 82840,
+    "minimum_share": 0.07102848865282473,
+    "largest_share": 0.30525108643167553,
+    "silhouette_euclidean": 0.3600609213283821,
+    "silhouette_jaccard": 0.367605883831831,
+    "db_euclidean": 1.6606242171563628,
+    "ch_euclidean": 463.4901913243374
+  },
+  {
+    "scope": "B",
+    "method": "K-Means",
+    "setting": "8",
+    "inertia": 67151.2788642403,
+    "iterations": 13,
+    "iteration_limit_hit": false,
+    "initial_ari": [
+      0.6693883182946592,
+      0.679929165063955,
+      0.688698242793272,
+      0.6754362249613413,
+      0.8799522800726909
+    ],
+    "resample_ari": [
+      0.8117864719491885,
+      0.6730896511158976,
+      0.6643534482297405,
+      0.8021097454885145,
+      0.6271250595716489
+    ],
+    "clusters": 8,
+    "n_apps": 82840,
+    "minimum_share": 0.06432882665379044,
+    "largest_share": 0.28378802510864315,
+    "silhouette_euclidean": 0.3661335942593013,
+    "silhouette_jaccard": 0.3816547098144382,
+    "db_euclidean": 1.54573851620512,
+    "ch_euclidean": 431.6141460814481
+  },
+  {
+    "scope": "B",
+    "method": "K-Means",
+    "setting": "9",
+    "inertia": 63252.849570802224,
+    "iterations": 6,
+    "iteration_limit_hit": false,
+    "initial_ari": [
+      0.682753751969266,
+      0.7168264601393368,
+      0.6263927510705677,
+      0.7180616550805186,
+      0.5966000374143241
+    ],
+    "resample_ari": [
+      0.9416327591052123,
+      0.935235057043191,
+      0.9300788581795228,
+      0.839937095212347,
+      0.8106811353886222
+    ],
+    "clusters": 9,
+    "n_apps": 82840,
+    "minimum_share": 0.05982617093191695,
+    "largest_share": 0.26749154997585706,
+    "silhouette_euclidean": 0.3813653781379519,
+    "silhouette_jaccard": 0.39358727184749476,
+    "db_euclidean": 1.5780915414467984,
+    "ch_euclidean": 407.92010909738957
+  },
+  {
+    "scope": "B",
+    "method": "Jaccard medoids",
+    "setting": "8",
+    "cost_jaccard": 18570.133827283826,
+    "iterations": 2,
+    "iteration_limit_hit": false,
+    "initial_ari": [
+      0.6648639396105235,
+      0.652861750869359,
+      0.6030794034281164,
+      0.6130171254595755
+    ],
+    "clusters": 8,
+    "n_apps": 82840,
+    "minimum_share": 0.014147754707870594,
+    "largest_share": 0.26104538870111055,
+    "silhouette_euclidean": 0.31393377019151086,
+    "silhouette_jaccard": 0.3769348571721257,
+    "db_euclidean": 1.6927829618561239,
+    "ch_euclidean": 300.8750294180872
+  },
+  {
+    "scope": "B",
+    "method": "Jaccard medoids",
+    "setting": "9",
+    "cost_jaccard": 16949.164735264734,
+    "iterations": 2,
+    "iteration_limit_hit": false,
+    "initial_ari": [
+      0.7582500282738778,
+      0.7401493148586755,
+      0.7243198788882492,
+      0.5939043025722116
+    ],
+    "clusters": 9,
+    "n_apps": 82840,
+    "minimum_share": 0.044072911636890394,
+    "largest_share": 0.26167310478029937,
+    "silhouette_euclidean": 0.3509677368436573,
+    "silhouette_jaccard": 0.4025618926218851,
+    "db_euclidean": 1.6842347181551642,
+    "ch_euclidean": 344.8586721566212
+  },
+  {
+    "scope": "B",
+    "method": "Mean Shift sample",
+    "setting": "1.01",
+    "fit_n": 1200,
+    "cluster_counts_from_fit": [
+      74,
+      63,
+      71
+    ],
+    "iterations": 6,
+    "iteration_limit_hit": false,
+    "resample_ari": [
+      0.9157681806644116,
+      0.8996690421046241
+    ],
+    "clusters": 74,
+    "n_apps": 82840,
+    "minimum_share": 9.657170449058426e-05,
+    "largest_share": 0.2961974891356832,
+    "silhouette_euclidean": 0.4451745866062081,
+    "silhouette_jaccard": 0.3979466519847613,
+    "db_euclidean": 1.1266304820852946,
+    "ch_euclidean": 111.01273829280967
+  },
+  {
+    "scope": "B",
+    "method": "Mean Shift sample",
+    "setting": "1.42",
+    "fit_n": 1200,
+    "cluster_counts_from_fit": [
+      9,
+      4,
+      13
+    ],
+    "iterations": 18,
+    "iteration_limit_hit": false,
+    "resample_ari": [
+      0.5906565022608424,
+      0.32876289368943606
+    ],
+    "clusters": 9,
+    "n_apps": 82840,
+    "minimum_share": 0.0016900048285852245,
+    "largest_share": 0.6722114920328344,
+    "silhouette_euclidean": 0.18197912510856748,
+    "silhouette_jaccard": 0.007602213168230979,
+    "db_euclidean": 1.71088715032171,
+    "ch_euclidean": 109.99892474608887
+  },
+  {
+    "scope": "B",
+    "method": "Mean Shift sample",
+    "setting": "2.01",
+    "fit_n": 1200,
+    "cluster_counts_from_fit": [
+      1,
+      1,
+      2
+    ],
+    "iterations": 6,
+    "iteration_limit_hit": false,
+    "resample_ari": [
+      1.0,
+      0.0
+    ],
+    "clusters": 1,
+    "n_apps": 82840,
+    "minimum_share": 1.0,
+    "largest_share": 1.0,
+    "silhouette_euclidean": null,
+    "silhouette_jaccard": null,
+    "db_euclidean": null,
+    "ch_euclidean": null
+  }
+]

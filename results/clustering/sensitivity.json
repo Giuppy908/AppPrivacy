@@ -1,0 +1,131 @@
+[
+  {
+    "configuration": "nonzero_refit_same_k",
+    "fit_apps": 82840,
+    "comparison_apps": 82840,
+    "ari": 0.7553414033542333,
+    "cluster_sizes_on_comparison": [
+      20682,
+      28345,
+      5773,
+      16691,
+      11349
+    ],
+    "meaning": "Both evaluated on B"
+  },
+  {
+    "configuration": "nonzero_refit_selected_k",
+    "fit_apps": 82840,
+    "comparison_apps": 82840,
+    "ari": 0.5634674645857708,
+    "cluster_sizes_on_comparison": [
+      11076,
+      13154,
+      8650,
+      5562,
+      22159,
+      4956,
+      6001,
+      5566,
+      5716
+    ],
+    "meaning": "Both evaluated on B; B chooses K=9"
+  },
+  {
+    "configuration": "tracking_squared_weight_0.5",
+    "fit_apps": 146070,
+    "comparison_apps": 146070,
+    "ari": 0.6180811835433161,
+    "cluster_sizes_on_comparison": [
+      14879,
+      90783,
+      11107,
+      11116,
+      18185
+    ],
+    "meaning": "Evaluated on A"
+  },
+  {
+    "configuration": "tracking_squared_weight_2.0",
+    "fit_apps": 146070,
+    "comparison_apps": 146070,
+    "ari": 0.9037796659107246,
+    "cluster_sizes_on_comparison": [
+      21289,
+      65810,
+      16204,
+      28553,
+      14214
+    ],
+    "meaning": "Evaluated on A"
+  },
+  {
+    "configuration": "exclude_explicit_dnc",
+    "fit_apps": 101832,
+    "comparison_apps": 101832,
+    "ari": 0.8527567516242813,
+    "cluster_sizes_on_comparison": [
+      18435,
+      18575,
+      16751,
+      26410,
+      21661
+    ],
+    "meaning": "DNC removed, other null profiles retained"
+  },
+  {
+    "configuration": "jaccard_medoids",
+    "fit_apps": 146070,
+    "comparison_apps": 146070,
+    "ari": 0.8623786603529918,
+    "cluster_sizes_on_comparison": [
+      26395,
+      63230,
+      20945,
+      10690,
+      24810
+    ],
+    "meaning": "Evaluated on A, same K"
+  },
+  {
+    "configuration": "tracking_by_any_linked",
+    "fit_apps": 146070,
+    "comparison_apps": 146070,
+    "ari": 0.7495964075202595,
+    "cluster_sizes_on_comparison": [
+      63230,
+      33547,
+      17740,
+      31553
+    ],
+    "meaning": "Descriptive four-state baseline, evaluated on A"
+  },
+  {
+    "configuration": "inclusive_refit_same_k_on_overlap",
+    "fit_apps": 172296,
+    "comparison_apps": 146070,
+    "ari": 0.8153346035437755,
+    "cluster_sizes_on_comparison": [
+      16625,
+      72300,
+      18103,
+      12067,
+      26975
+    ],
+    "meaning": "Exclusive IDs only for ARI, inclusive fit includes every eligible ID once"
+  },
+  {
+    "configuration": "inclusive_projection_vs_refit",
+    "fit_apps": 172296,
+    "comparison_apps": 172296,
+    "ari": 0.8311903681634064,
+    "cluster_sizes_on_comparison": [
+      17761,
+      82237,
+      23874,
+      13277,
+      35147
+    ],
+    "meaning": "Both label the same inclusive IDs; only the second model is fitted on inclusive"
+  }
+]

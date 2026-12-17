@@ -1,0 +1,358 @@
+{
+  "revision": "8d07b6a42ad85939b6ae22e094c1b32058fdce55",
+  "sha256": {
+    "apps.csv": "b84b59bd99fdcb902e0a345e29b11f2279f570e985e478b5b1da534bf1f7f0fe",
+    "app_genre.csv": "264777bf6d240c607a8cc77872488a7fce990b3bb2d4b9c3c698e76c0bc00d26",
+    "app_store_labels.csv": "f3b6ed5dba29c8f43fafa5280fba39a81e808d57ee9643d6c591f10a0b390e4a",
+    "app-to-policy.csv": "95624b91546f331a34d0dc0716fbc196c83e903c8bf1fad7fb2e971b53a7f1ac"
+  },
+  "audit": {
+    "source_scope": [
+      {
+        "country_code": "us",
+        "app_flavor": "",
+        "month": "2024-01",
+        "run_id": 95,
+        "source_rows": 43,
+        "first_timestamp": "2024-01-11 06:50:18",
+        "last_timestamp": "2024-01-13 18:10:32"
+      },
+      {
+        "country_code": "us",
+        "app_flavor": "iosSoftware",
+        "month": "2024-01",
+        "run_id": 95,
+        "source_rows": 1239599,
+        "first_timestamp": "2024-01-11 05:03:49",
+        "last_timestamp": "2024-01-13 19:17:35"
+      }
+    ],
+    "source_store_ids": 1239636,
+    "scope_app_ids_and_multiplicity": [
+      {
+        "source_records": 1,
+        "apps": 1239587
+      },
+      {
+        "source_records": 2,
+        "apps": 6
+      }
+    ],
+    "chart_metadata": {
+      "populated": 12293,
+      "zero": 1227306
+    },
+    "target_codes_in_chart_metadata": [
+      {
+        "chart_genre_code": 6005,
+        "chart_genre_name": "Social Networking",
+        "source_rows": 364
+      },
+      {
+        "chart_genre_code": 6013,
+        "chart_genre_name": "Health & Fitness",
+        "source_rows": 367
+      },
+      {
+        "chart_genre_code": 6016,
+        "chart_genre_name": "Entertainment",
+        "source_rows": 342
+      }
+    ],
+    "target_membership_distribution": [
+      {
+        "target_genre_count": 0,
+        "apps": 826780
+      },
+      {
+        "target_genre_count": 1,
+        "apps": 346140
+      },
+      {
+        "target_genre_count": 2,
+        "apps": 66673
+      }
+    ],
+    "label_status_distribution": [
+      {
+        "label_status": "analyzable",
+        "apps": 474648,
+        "data_not_collected": 172922,
+        "tracking": 108958
+      },
+      {
+        "label_status": "unobserved",
+        "apps": 764945,
+        "data_not_collected": null,
+        "tracking": null
+      }
+    ],
+    "overlaps": [
+      {
+        "genres": [
+          "Games",
+          "Social Networking"
+        ],
+        "shared_apps": 763
+      },
+      {
+        "genres": [
+          "Games",
+          "Health & Fitness"
+        ],
+        "shared_apps": 836
+      },
+      {
+        "genres": [
+          "Games",
+          "Entertainment"
+        ],
+        "shared_apps": 58698
+      },
+      {
+        "genres": [
+          "Social Networking",
+          "Health & Fitness"
+        ],
+        "shared_apps": 1039
+      },
+      {
+        "genres": [
+          "Social Networking",
+          "Entertainment"
+        ],
+        "shared_apps": 4470
+      },
+      {
+        "genres": [
+          "Health & Fitness",
+          "Entertainment"
+        ],
+        "shared_apps": 867
+      }
+    ]
+  },
+  "genres": {
+    "total_rows": 2253412,
+    "matched_scope_rows": 2253317,
+    "outside_scope_rows": 95,
+    "orphan_rows": 0,
+    "unique_scope_pairs": 2253304,
+    "duplicate_scope_pairs": 13
+  },
+  "labels": {
+    "total_rows": 2533574,
+    "matched_scope_rows": 2533313,
+    "outside_scope_rows": 261,
+    "orphan_rows": 0,
+    "invalid_rows_in_scope": 0,
+    "in_scope_patterns": {
+      "0001": 172923,
+      "0010": 798089,
+      "0100": 1316580,
+      "1000": 245721
+    }
+  },
+  "comparison": {
+    "exclusive": [
+      {
+        "genre_code": 6005,
+        "genre_name": "Social Networking",
+        "total": 41017,
+        "available": 15199,
+        "analyzable": 15199,
+        "unobserved": 25818,
+        "ambiguous": 0,
+        "data_not_collected": 4263,
+        "tracking": 2626,
+        "pct_available_of_total": 37.05536728673477,
+        "pct_analyzable_of_total": 37.05536728673477,
+        "pct_tracking_of_analyzable": 17.277452463977895,
+        "pct_tracking_of_total": 6.402223468318015
+      },
+      {
+        "genre_code": 6013,
+        "genre_name": "Health & Fitness",
+        "total": 95649,
+        "available": 42097,
+        "analyzable": 42097,
+        "unobserved": 53552,
+        "ambiguous": 0,
+        "data_not_collected": 11935,
+        "tracking": 5444,
+        "pct_available_of_total": 44.011960396867714,
+        "pct_analyzable_of_total": 44.011960396867714,
+        "pct_tracking_of_analyzable": 12.932037912440316,
+        "pct_tracking_of_total": 5.69164340453115
+      },
+      {
+        "genre_code": 6014,
+        "genre_name": "Games",
+        "total": 120406,
+        "available": 55486,
+        "analyzable": 55486,
+        "unobserved": 64920,
+        "ambiguous": 0,
+        "data_not_collected": 14126,
+        "tracking": 32560,
+        "pct_available_of_total": 46.082421141803565,
+        "pct_analyzable_of_total": 46.082421141803565,
+        "pct_tracking_of_analyzable": 58.68146919943769,
+        "pct_tracking_of_total": 27.041841768682623
+      },
+      {
+        "genre_code": 6016,
+        "genre_name": "Entertainment",
+        "total": 89068,
+        "available": 33288,
+        "analyzable": 33288,
+        "unobserved": 55780,
+        "ambiguous": 0,
+        "data_not_collected": 13914,
+        "tracking": 8663,
+        "pct_available_of_total": 37.373692010598646,
+        "pct_analyzable_of_total": 37.373692010598646,
+        "pct_tracking_of_analyzable": 26.024393174717616,
+        "pct_tracking_of_total": 9.726276552746217
+      }
+    ],
+    "membership": [
+      {
+        "genre_code": 6005,
+        "genre_name": "Social Networking",
+        "total": 47289,
+        "available": 17679,
+        "analyzable": 17679,
+        "unobserved": 29610,
+        "ambiguous": 0,
+        "data_not_collected": 4759,
+        "tracking": 3257,
+        "pct_available_of_total": 37.38501554272664,
+        "pct_analyzable_of_total": 37.38501554272664,
+        "pct_tracking_of_analyzable": 18.422987725550087,
+        "pct_tracking_of_total": 6.887436824631521
+      },
+      {
+        "genre_code": 6013,
+        "genre_name": "Health & Fitness",
+        "total": 98391,
+        "available": 43467,
+        "analyzable": 43467,
+        "unobserved": 54924,
+        "ambiguous": 0,
+        "data_not_collected": 12257,
+        "tracking": 5716,
+        "pct_available_of_total": 44.177821142177635,
+        "pct_analyzable_of_total": 44.177821142177635,
+        "pct_tracking_of_analyzable": 13.150205903328962,
+        "pct_tracking_of_total": 5.809474443800754
+      },
+      {
+        "genre_code": 6014,
+        "genre_name": "Games",
+        "total": 180703,
+        "available": 79172,
+        "analyzable": 79172,
+        "unobserved": 101531,
+        "ambiguous": 0,
+        "data_not_collected": 19365,
+        "tracking": 46952,
+        "pct_available_of_total": 43.81332905375118,
+        "pct_analyzable_of_total": 43.81332905375118,
+        "pct_tracking_of_analyzable": 59.303794270701765,
+        "pct_tracking_of_total": 25.982966525182206
+      },
+      {
+        "genre_code": 6016,
+        "genre_name": "Entertainment",
+        "total": 153103,
+        "available": 58204,
+        "analyzable": 58204,
+        "unobserved": 94899,
+        "ambiguous": 0,
+        "data_not_collected": 19477,
+        "tracking": 23248,
+        "pct_available_of_total": 38.01623743492943,
+        "pct_analyzable_of_total": 38.01623743492943,
+        "pct_tracking_of_analyzable": 39.94227200879665,
+        "pct_tracking_of_total": 15.184548963769489
+      }
+    ]
+  },
+  "policy_mapping": [
+    {
+      "case": "Prime Video",
+      "app": {
+        "app_id": 545519333,
+        "app_table_id": 130813836,
+        "app_name": "Amazon Prime Video",
+        "app_url": "https://apps.apple.com/us/app/amazon-prime-video/id545519333",
+        "insert_timestamp": "2024-01-12 06:08:23",
+        "chart_genre_code": 6016,
+        "chart_genre_name": "Entertainment",
+        "privacy_policy_url": "https://www.primevideo.com/ww-av-legal-home",
+        "source_records": 1,
+        "target_genre_count": 1,
+        "label_rows": 42,
+        "invalid_label_rows": 0,
+        "label_status": "analyzable",
+        "tracking_declared": 0,
+        "data_not_collected": 0
+      },
+      "genres": [
+        {
+          "genre_code": 6012,
+          "genre_name": null
+        },
+        {
+          "genre_code": 6016,
+          "genre_name": "Entertainment"
+        }
+      ],
+      "mapping_rows": [
+        {
+          "app_table_id": 130813836,
+          "app_store_id": 545519333,
+          "privacy_policy_url": "https://www.primevideo.com/ww-av-legal-home",
+          "privacy_policy_index": 332845,
+          "url_matches_metadata": true
+        }
+      ]
+    },
+    {
+      "case": "Disney+",
+      "app": {
+        "app_id": 1446075923,
+        "app_table_id": 130901045,
+        "app_name": "Disney+",
+        "app_url": "https://apps.apple.com/us/app/disney/id1446075923",
+        "insert_timestamp": "2024-01-12 09:53:35",
+        "chart_genre_code": 6016,
+        "chart_genre_name": "Entertainment",
+        "privacy_policy_url": "https://privacy.thewaltdisneycompany.com/en/current-privacy-policy/",
+        "source_records": 1,
+        "target_genre_count": 1,
+        "label_rows": 27,
+        "invalid_label_rows": 0,
+        "label_status": "analyzable",
+        "tracking_declared": 1,
+        "data_not_collected": 0
+      },
+      "genres": [
+        {
+          "genre_code": 6016,
+          "genre_name": "Entertainment"
+        }
+      ],
+      "mapping_rows": [
+        {
+          "app_table_id": 130901045,
+          "app_store_id": 1446075923,
+          "privacy_policy_url": "https://privacy.thewaltdisneycompany.com/en/current-privacy-policy/",
+          "privacy_policy_index": 101168,
+          "url_matches_metadata": true
+        }
+      ]
+    }
+  ]
+}

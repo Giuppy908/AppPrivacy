@@ -1,0 +1,5 @@
+combination,weight_in_inclusive_analyzable_pct,contribution_vs_exclusive_pp,total,available,analyzable,unobserved,ambiguous,data_not_collected,tracking,unknown_tracking,availability_pct,analyzable_pct,tracking_conditional_pct,tracking_documented_min_pct,tracking_compatible_max_pct
+Entertainment,57.19194557,0.0,89068,33288,33288,55780,0,13914,8663,55780,37.37369201,37.37369201,26.02439317,9.72627655,72.35258454
+Games + Entertainment,39.47323208,13.933571,58698,22975,22975,35723,0,5067,14089,35723,39.14102695,39.14102695,61.32317737,24.00252138,84.86149443
+Social Networking + Entertainment,2.69397292,0.0153555,4470,1568,1568,2902,0,375,417,2902,35.07829978,35.07829978,26.59438776,9.32885906,74.25055928
+Health & Fitness + Entertainment,0.64084943,-0.0310477,867,373,373,494,0,121,79,494,43.02191465,43.02191465,21.17962466,9.11188005,66.0899654

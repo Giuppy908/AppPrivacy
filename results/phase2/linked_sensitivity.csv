@@ -1,0 +1,57 @@
+genre,data_type,exclusive_pct,inclusive_pct,delta_pp,exclusive_genre_rank,inclusive_genre_rank
+Games,identifiers,35.66305014,34.33284495,-1.3302052,3,3
+Games,diagnostics,23.30317558,22.99676653,-0.3064091,1,1
+Games,usage_data,31.43315431,31.11074622,-0.3224081,1,1
+Games,contact_info,6.23040046,6.27747183,0.0470714,4,4
+Games,location,18.03518005,18.11120093,0.0760209,1,1
+Games,user_content,6.04296579,6.41640984,0.373444,4,4
+Games,purchases,13.8557474,13.19153236,-0.664215,1,2
+Games,financial_info,1.91760084,1.63189006,-0.2857108,3,3
+Games,other,10.63871968,9.58924872,-1.049471,1,1
+Games,search_history,0.18743467,0.21093316,0.0234985,4,4
+Games,contacts,0.69747324,0.70479462,0.0073214,3,3
+Games,health_fitness,0.01802256,0.08209973,0.0640772,4,4
+Games,sensitive,0.03424287,0.06189057,0.0276477,4,4
+Games,browsing_history,0.20185272,0.2134593,0.0116066,3,3
+Social Networking,identifiers,35.91683663,36.90253974,0.9857031,2,2
+Social Networking,diagnostics,12.86926771,13.12857062,0.2593029,3,4
+Social Networking,usage_data,20.15264162,21.14938628,0.9967447,3,4
+Social Networking,contact_info,45.37798539,45.61343967,0.2354543,2,2
+Social Networking,location,15.902362,15.82668703,-0.075675,2,2
+Social Networking,user_content,29.29140075,29.60574693,0.3143462,1,1
+Social Networking,purchases,5.36219488,6.42570281,1.0635079,3,4
+Social Networking,financial_info,2.77649845,3.56354997,0.7870515,2,2
+Social Networking,other,2.28962432,3.04881498,0.7591907,3,3
+Social Networking,search_history,4.0265807,3.82374569,-0.202835,1,1
+Social Networking,contacts,3.87525495,3.8463714,-0.0288835,1,1
+Social Networking,health_fitness,0.7303112,1.09734714,0.3670359,2,2
+Social Networking,sensitive,3.68445292,3.62577069,-0.0586822,2,2
+Social Networking,browsing_history,0.54608856,0.54867357,0.002585,1,1
+Health & Fitness,identifiers,39.16193553,39.22055812,0.0586226,1,1
+Health & Fitness,diagnostics,22.84723377,22.53893758,-0.3082962,2,2
+Health & Fitness,usage_data,27.1230729,27.14012929,0.0170564,2,2
+Health & Fitness,contact_info,49.26479322,49.15223043,-0.1125628,1,1
+Health & Fitness,location,10.1788726,10.24455334,0.0656807,3,4
+Health & Fitness,user_content,27.3131102,27.35408471,0.0409745,2,2
+Health & Fitness,purchases,13.82758866,13.8196793,-0.0079094,2,1
+Health & Fitness,financial_info,17.54994418,17.33959095,-0.2103532,1,1
+Health & Fitness,other,2.54174882,2.79522396,0.2534751,2,4
+Health & Fitness,search_history,1.38489679,1.37115513,-0.0137417,2,2
+Health & Fitness,contacts,1.58918688,1.58511054,-0.0040763,2,2
+Health & Fitness,health_fitness,15.26237024,15.10801298,-0.1543573,1,1
+Health & Fitness,sensitive,6.53253201,6.3818529,-0.1506791,1,1
+Health & Fitness,browsing_history,0.1686581,0.17944648,0.0107884,4,4
+Entertainment,identifiers,20.28658976,24.89519621,4.6086065,4,4
+Entertainment,diagnostics,8.27625571,13.9543674,5.6781117,4,3
+Entertainment,usage_data,15.31182408,21.40402721,6.0922031,4,3
+Entertainment,contact_info,16.45037251,13.02315992,-3.4272126,3,3
+Entertainment,location,8.97320356,12.83416947,3.8609659,4,3
+Entertainment,user_content,7.14371545,7.56820837,0.4244929,3,3
+Entertainment,purchases,3.5568373,6.78132087,3.2244836,4,3
+Entertainment,financial_info,1.32780582,1.28341695,-0.0443889,4,4
+Entertainment,other,1.09348714,3.54442994,2.4509428,4,2
+Entertainment,search_history,1.0814708,0.81094083,-0.27053,3,3
+Entertainment,contacts,0.28839221,0.55322658,0.2648344,4,4
+Entertainment,health_fitness,0.09913482,0.09105903,-0.0080758,3,3
+Entertainment,sensitive,0.35147801,0.32300186,-0.0284762,3,3
+Entertainment,browsing_history,0.31843307,0.29551234,-0.0229207,2,2

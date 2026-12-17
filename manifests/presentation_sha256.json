@@ -1,0 +1,16 @@
+{
+  "constraints-verified.txt": "7b232a4c3fcd87a97c92f1276e508401c49ba08f49da08602d8f49e97315ea9d",
+  "docs/figure_traceability.csv": "901d8f8e54bb53c8e023409a2074cedb7a310f061c51ef733ffb154455906c4d",
+  "docs/presentation_pipeline.md": "ee29b3b240cca97ca128382d34fa86afdb1529b2eb6661fafdd5b7d084b77420",
+  "docs/slide_claims_traceability.csv": "58ead7910e4f171418b9b3d687f65a7ce808f0578ddb179db32e7bf9ff7d29ef",
+  "presentation/AppPrivacy.pdf": "915b33d37643fab67045f04791862e13c901519ab2c553f51fddcee14ba37db4",
+  "presentation/AppPrivacy.pptx": "08ff069cf2b867f2a5652c4ceed2561685a7bbbbac89a0716c35143d3f29af09",
+  "presentation/README.md": "4db9c8de05daf65b918c3be65ec25b90d9c90d9b5d0f5eaa9af54c2409343871",
+  "presentation/fonts/Inter-Bold.ttf": "288316099b1e0a47a4716d159098005eef7c0066921f34e3200393dbdb01947f",
+  "presentation/fonts/Inter-Regular.ttf": "40d692fce188e4471e2b3cba937be967878f631ad3ebbbdcd587687c7ebe0c82",
+  "presentation/fonts/OFL.txt": "262481e844521b326f5ecd053e59b98c8b2da78c8ee1bdbb6e8174305e54935a",
+  "presentation/slide_links.json": "c20c912cb585ed48e08195f4a97a5938cd3447b35ead5e55737c300b742bf98f",
+  "presentation/slide_map.json": "237538719ee7efc9bf739aabfe481f4adc4d04c976450a05bcd9c64a3d9911cc",
+  "requirements-validation.txt": "e0b08a829a0c9ee61ba0183047f57e9616938101746b19200800616a6c10ea51",
+  "src/export_presentation_pdf.py": "ed4f7a504841c0b837c0f8d6cbce266877ef20148df415755e6fe60787c2b43c"
+}

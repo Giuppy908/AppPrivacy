@@ -1,0 +1,169 @@
+genre,rule,data_type,data_type_name,declared,analyzable,linked_pct
+Games,exclusive,identifiers,Identifiers,19788,55486,35.66305014
+Games,exclusive,diagnostics,Diagnostics,12930,55486,23.30317558
+Games,exclusive,usage_data,Usage Data,17441,55486,31.43315431
+Games,exclusive,contact_info,Contact Info,3457,55486,6.23040046
+Games,exclusive,location,Location,10007,55486,18.03518005
+Games,exclusive,user_content,User Content,3353,55486,6.04296579
+Games,exclusive,purchases,Purchases,7688,55486,13.8557474
+Games,exclusive,financial_info,Financial Info,1064,55486,1.91760084
+Games,exclusive,other,Other,5903,55486,10.63871968
+Games,exclusive,search_history,Search History,104,55486,0.18743467
+Games,exclusive,contacts,Contacts,387,55486,0.69747324
+Games,exclusive,health_fitness,Health & Fitness,10,55486,0.01802256
+Games,exclusive,sensitive,Sensitive,19,55486,0.03424287
+Games,exclusive,browsing_history,Browsing History,112,55486,0.20185272
+Games,inclusive,identifiers,Identifiers,27182,79172,34.33284495
+Games,inclusive,diagnostics,Diagnostics,18207,79172,22.99676653
+Games,inclusive,usage_data,Usage Data,24631,79172,31.11074622
+Games,inclusive,contact_info,Contact Info,4970,79172,6.27747183
+Games,inclusive,location,Location,14339,79172,18.11120093
+Games,inclusive,user_content,User Content,5080,79172,6.41640984
+Games,inclusive,purchases,Purchases,10444,79172,13.19153236
+Games,inclusive,financial_info,Financial Info,1292,79172,1.63189006
+Games,inclusive,other,Other,7592,79172,9.58924872
+Games,inclusive,search_history,Search History,167,79172,0.21093316
+Games,inclusive,contacts,Contacts,558,79172,0.70479462
+Games,inclusive,health_fitness,Health & Fitness,65,79172,0.08209973
+Games,inclusive,sensitive,Sensitive,49,79172,0.06189057
+Games,inclusive,browsing_history,Browsing History,169,79172,0.2134593
+Games,added,identifiers,Identifiers,7394,23686,31.21675251
+Games,added,diagnostics,Diagnostics,5277,23686,22.27898337
+Games,added,usage_data,Usage Data,7190,23686,30.35548425
+Games,added,contact_info,Contact Info,1513,23686,6.38773959
+Games,added,location,Location,4332,23686,18.28928481
+Games,added,user_content,User Content,1727,23686,7.29122689
+Games,added,purchases,Purchases,2756,23686,11.63556531
+Games,added,financial_info,Financial Info,228,23686,0.96259394
+Games,added,other,Other,1689,23686,7.13079456
+Games,added,search_history,Search History,63,23686,0.2659799
+Games,added,contacts,Contacts,171,23686,0.72194545
+Games,added,health_fitness,Health & Fitness,55,23686,0.23220468
+Games,added,sensitive,Sensitive,30,23686,0.1266571
+Games,added,browsing_history,Browsing History,57,23686,0.24064848
+Social Networking,exclusive,identifiers,Identifiers,5459,15199,35.91683663
+Social Networking,exclusive,diagnostics,Diagnostics,1956,15199,12.86926771
+Social Networking,exclusive,usage_data,Usage Data,3063,15199,20.15264162
+Social Networking,exclusive,contact_info,Contact Info,6897,15199,45.37798539
+Social Networking,exclusive,location,Location,2417,15199,15.902362
+Social Networking,exclusive,user_content,User Content,4452,15199,29.29140075
+Social Networking,exclusive,purchases,Purchases,815,15199,5.36219488
+Social Networking,exclusive,financial_info,Financial Info,422,15199,2.77649845
+Social Networking,exclusive,other,Other,348,15199,2.28962432
+Social Networking,exclusive,search_history,Search History,612,15199,4.0265807
+Social Networking,exclusive,contacts,Contacts,589,15199,3.87525495
+Social Networking,exclusive,health_fitness,Health & Fitness,111,15199,0.7303112
+Social Networking,exclusive,sensitive,Sensitive,560,15199,3.68445292
+Social Networking,exclusive,browsing_history,Browsing History,83,15199,0.54608856
+Social Networking,inclusive,identifiers,Identifiers,6524,17679,36.90253974
+Social Networking,inclusive,diagnostics,Diagnostics,2321,17679,13.12857062
+Social Networking,inclusive,usage_data,Usage Data,3739,17679,21.14938628
+Social Networking,inclusive,contact_info,Contact Info,8064,17679,45.61343967
+Social Networking,inclusive,location,Location,2798,17679,15.82668703
+Social Networking,inclusive,user_content,User Content,5234,17679,29.60574693
+Social Networking,inclusive,purchases,Purchases,1136,17679,6.42570281
+Social Networking,inclusive,financial_info,Financial Info,630,17679,3.56354997
+Social Networking,inclusive,other,Other,539,17679,3.04881498
+Social Networking,inclusive,search_history,Search History,676,17679,3.82374569
+Social Networking,inclusive,contacts,Contacts,680,17679,3.8463714
+Social Networking,inclusive,health_fitness,Health & Fitness,194,17679,1.09734714
+Social Networking,inclusive,sensitive,Sensitive,641,17679,3.62577069
+Social Networking,inclusive,browsing_history,Browsing History,97,17679,0.54867357
+Social Networking,added,identifiers,Identifiers,1065,2480,42.94354839
+Social Networking,added,diagnostics,Diagnostics,365,2480,14.71774194
+Social Networking,added,usage_data,Usage Data,676,2480,27.25806452
+Social Networking,added,contact_info,Contact Info,1167,2480,47.05645161
+Social Networking,added,location,Location,381,2480,15.36290323
+Social Networking,added,user_content,User Content,782,2480,31.53225806
+Social Networking,added,purchases,Purchases,321,2480,12.94354839
+Social Networking,added,financial_info,Financial Info,208,2480,8.38709677
+Social Networking,added,other,Other,191,2480,7.7016129
+Social Networking,added,search_history,Search History,64,2480,2.58064516
+Social Networking,added,contacts,Contacts,91,2480,3.66935484
+Social Networking,added,health_fitness,Health & Fitness,83,2480,3.34677419
+Social Networking,added,sensitive,Sensitive,81,2480,3.26612903
+Social Networking,added,browsing_history,Browsing History,14,2480,0.56451613
+Health & Fitness,exclusive,identifiers,Identifiers,16486,42097,39.16193553
+Health & Fitness,exclusive,diagnostics,Diagnostics,9618,42097,22.84723377
+Health & Fitness,exclusive,usage_data,Usage Data,11418,42097,27.1230729
+Health & Fitness,exclusive,contact_info,Contact Info,20739,42097,49.26479322
+Health & Fitness,exclusive,location,Location,4285,42097,10.1788726
+Health & Fitness,exclusive,user_content,User Content,11498,42097,27.3131102
+Health & Fitness,exclusive,purchases,Purchases,5821,42097,13.82758866
+Health & Fitness,exclusive,financial_info,Financial Info,7388,42097,17.54994418
+Health & Fitness,exclusive,other,Other,1070,42097,2.54174882
+Health & Fitness,exclusive,search_history,Search History,583,42097,1.38489679
+Health & Fitness,exclusive,contacts,Contacts,669,42097,1.58918688
+Health & Fitness,exclusive,health_fitness,Health & Fitness,6425,42097,15.26237024
+Health & Fitness,exclusive,sensitive,Sensitive,2750,42097,6.53253201
+Health & Fitness,exclusive,browsing_history,Browsing History,71,42097,0.1686581
+Health & Fitness,inclusive,identifiers,Identifiers,17048,43467,39.22055812
+Health & Fitness,inclusive,diagnostics,Diagnostics,9797,43467,22.53893758
+Health & Fitness,inclusive,usage_data,Usage Data,11797,43467,27.14012929
+Health & Fitness,inclusive,contact_info,Contact Info,21365,43467,49.15223043
+Health & Fitness,inclusive,location,Location,4453,43467,10.24455334
+Health & Fitness,inclusive,user_content,User Content,11890,43467,27.35408471
+Health & Fitness,inclusive,purchases,Purchases,6007,43467,13.8196793
+Health & Fitness,inclusive,financial_info,Financial Info,7537,43467,17.33959095
+Health & Fitness,inclusive,other,Other,1215,43467,2.79522396
+Health & Fitness,inclusive,search_history,Search History,596,43467,1.37115513
+Health & Fitness,inclusive,contacts,Contacts,689,43467,1.58511054
+Health & Fitness,inclusive,health_fitness,Health & Fitness,6567,43467,15.10801298
+Health & Fitness,inclusive,sensitive,Sensitive,2774,43467,6.3818529
+Health & Fitness,inclusive,browsing_history,Browsing History,78,43467,0.17944648
+Health & Fitness,added,identifiers,Identifiers,562,1370,41.02189781
+Health & Fitness,added,diagnostics,Diagnostics,179,1370,13.06569343
+Health & Fitness,added,usage_data,Usage Data,379,1370,27.66423358
+Health & Fitness,added,contact_info,Contact Info,626,1370,45.69343066
+Health & Fitness,added,location,Location,168,1370,12.26277372
+Health & Fitness,added,user_content,User Content,392,1370,28.61313869
+Health & Fitness,added,purchases,Purchases,186,1370,13.57664234
+Health & Fitness,added,financial_info,Financial Info,149,1370,10.87591241
+Health & Fitness,added,other,Other,145,1370,10.58394161
+Health & Fitness,added,search_history,Search History,13,1370,0.94890511
+Health & Fitness,added,contacts,Contacts,20,1370,1.45985401
+Health & Fitness,added,health_fitness,Health & Fitness,142,1370,10.3649635
+Health & Fitness,added,sensitive,Sensitive,24,1370,1.75182482
+Health & Fitness,added,browsing_history,Browsing History,7,1370,0.51094891
+Entertainment,exclusive,identifiers,Identifiers,6753,33288,20.28658976
+Entertainment,exclusive,diagnostics,Diagnostics,2755,33288,8.27625571
+Entertainment,exclusive,usage_data,Usage Data,5097,33288,15.31182408
+Entertainment,exclusive,contact_info,Contact Info,5476,33288,16.45037251
+Entertainment,exclusive,location,Location,2987,33288,8.97320356
+Entertainment,exclusive,user_content,User Content,2378,33288,7.14371545
+Entertainment,exclusive,purchases,Purchases,1184,33288,3.5568373
+Entertainment,exclusive,financial_info,Financial Info,442,33288,1.32780582
+Entertainment,exclusive,other,Other,364,33288,1.09348714
+Entertainment,exclusive,search_history,Search History,360,33288,1.0814708
+Entertainment,exclusive,contacts,Contacts,96,33288,0.28839221
+Entertainment,exclusive,health_fitness,Health & Fitness,33,33288,0.09913482
+Entertainment,exclusive,sensitive,Sensitive,117,33288,0.35147801
+Entertainment,exclusive,browsing_history,Browsing History,106,33288,0.31843307
+Entertainment,inclusive,identifiers,Identifiers,14490,58204,24.89519621
+Entertainment,inclusive,diagnostics,Diagnostics,8122,58204,13.9543674
+Entertainment,inclusive,usage_data,Usage Data,12458,58204,21.40402721
+Entertainment,inclusive,contact_info,Contact Info,7580,58204,13.02315992
+Entertainment,inclusive,location,Location,7470,58204,12.83416947
+Entertainment,inclusive,user_content,User Content,4405,58204,7.56820837
+Entertainment,inclusive,purchases,Purchases,3947,58204,6.78132087
+Entertainment,inclusive,financial_info,Financial Info,747,58204,1.28341695
+Entertainment,inclusive,other,Other,2063,58204,3.54442994
+Entertainment,inclusive,search_history,Search History,472,58204,0.81094083
+Entertainment,inclusive,contacts,Contacts,322,58204,0.55322658
+Entertainment,inclusive,health_fitness,Health & Fitness,53,58204,0.09105903
+Entertainment,inclusive,sensitive,Sensitive,188,58204,0.32300186
+Entertainment,inclusive,browsing_history,Browsing History,172,58204,0.29551234
+Entertainment,added,identifiers,Identifiers,7737,24916,31.05233585
+Entertainment,added,diagnostics,Diagnostics,5367,24916,21.54037566
+Entertainment,added,usage_data,Usage Data,7361,24916,29.54326537
+Entertainment,added,contact_info,Contact Info,2104,24916,8.44437309
+Entertainment,added,location,Location,4483,24916,17.99245465
+Entertainment,added,user_content,User Content,2027,24916,8.13533472
+Entertainment,added,purchases,Purchases,2763,24916,11.08925991
+Entertainment,added,financial_info,Financial Info,305,24916,1.22411302
+Entertainment,added,other,Other,1699,24916,6.81891154
+Entertainment,added,search_history,Search History,112,24916,0.44951035
+Entertainment,added,contacts,Contacts,226,24916,0.90704768
+Entertainment,added,health_fitness,Health & Fitness,20,24916,0.08026971
+Entertainment,added,sensitive,Sensitive,71,24916,0.28495746
+Entertainment,added,browsing_history,Browsing History,66,24916,0.26489003

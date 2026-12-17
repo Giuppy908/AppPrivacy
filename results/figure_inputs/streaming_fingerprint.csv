@@ -1,0 +1,29 @@
+app,data_type,linked,tracking_declared_for_type
+Prime Video,identifiers,1,0
+Prime Video,diagnostics,1,0
+Prime Video,usage_data,1,0
+Prime Video,contact_info,1,0
+Prime Video,location,1,0
+Prime Video,user_content,1,0
+Prime Video,purchases,1,0
+Prime Video,financial_info,1,0
+Prime Video,other,1,0
+Prime Video,search_history,1,0
+Prime Video,contacts,0,0
+Prime Video,health_fitness,0,0
+Prime Video,sensitive,0,0
+Prime Video,browsing_history,0,0
+Disney+,identifiers,1,0
+Disney+,diagnostics,0,0
+Disney+,usage_data,1,1
+Disney+,contact_info,1,0
+Disney+,location,1,0
+Disney+,user_content,0,0
+Disney+,purchases,1,0
+Disney+,financial_info,0,0
+Disney+,other,0,0
+Disney+,search_history,1,0
+Disney+,contacts,0,0
+Disney+,health_fitness,0,0
+Disney+,sensitive,0,0
+Disney+,browsing_history,0,0

@@ -1,0 +1,11 @@
+set,members,n
+Games,1,120406
+Social Networking,1,41017
+Health & Fitness,1,95649
+Entertainment,1,89068
+Games + Social Networking,2,763
+Games + Health & Fitness,2,836
+Games + Entertainment,2,58698
+Social Networking + Health & Fitness,2,1039
+Social Networking + Entertainment,2,4470
+Health & Fitness + Entertainment,2,867

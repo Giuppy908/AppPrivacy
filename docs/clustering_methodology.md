@@ -1,0 +1,27 @@
+# Exploratory clustering of App Store disclosures
+
+A row is one distinct App Store ID in the January 2024 U.S. iOS release with an analyzable label. The 15 binary columns are declared tracking followed by the 14 source data types in valid Data Linked to You rows. Category flags are unioned over source rows per app. An observed zero records an undeclared feature within an analyzable label. Unobserved and ambiguous apps are excluded. Explicit Data Not Collected lies within the zero vectors. A tracking-only vector has zero linked types and a nonzero 15-feature vector. Genre is used for cohort definitions and interpretation. Including it in the model would directly affect the grouping subsequently compared across genres. [Analysis script](../src/analizza_clustering_privacy.py) · [Results dictionary](clustering_results_dictionary.md)
+
+| Population | Distinct apps | Distinct profiles | Zero vectors | Explicit DNC |
+|---|---:|---:|---:|---:|
+| A: exactly one selected genre | 146,070 | 1,939 | 63,230 | 44,238 |
+| B: nonzero vectors in A | 82,840 | 1,938 | 0 | 0 |
+| I: at least one selected genre | 172,296 | 2,030 | 72,676 | 50,048 |
+
+An exclusive app may belong to other App Store genres outside the four selected categories. I counts a shared app once in the feature matrix. A per-genre table can count it once in each relevant genre. In A, 18,992 zero vectors come from other analyzable labels.
+
+## Weighted K-Means and diagnostics
+
+Given distinct vectors xᵤ with app frequencies wᵤ, K-Means minimizes Σᵤ wᵤ ‖xᵤ−μ_{zᵤ}‖². The weighted objective equals that of repeated app rows for fixed assignments and centers. Lloyd updates alternate between nearest center and weighted mean. Fits may still differ from an expanded fit in initialization, stopping tolerances, equal-distance ties, summation order and treatment of empty clusters. The recorded configuration uses K-Means++ with 12 starts, at most 300 iterations, tolerance 10⁻⁴ and seed 42026. Initialization diagnostics compare five single-start fits. Resampling diagnostics refit after selecting 80% of app IDs without replacement, then predict the full scope and compare to the full-fit labels. Silhouettes and internal scatter diagnostics use a common uniform sample of 2,000 app IDs within each scope. ARI compares the groupings of the same observations. [K-Means implementation contract](https://scikit-learn.org/1.7/modules/generated/sklearn.cluster.KMeans.html) · [Adjusted Rand index](https://scikit-learn.org/1.7/modules/generated/sklearn.metrics.adjusted_rand_score.html)
+
+The model rule evaluates K=2–9, requires minimum cluster share 4%, retains silhouette values within 0.025 of the eligible peak, retains median refit ARI within 0.025 of the peak among remaining candidates, then selects the smallest K. A selects five, with silhouette 0.5704363, refit median ARI 0.9542174 and smallest cluster 10.1602%. K=7 has a stronger eligible silhouette (0.5822055). K=9 has the largest measured A silhouette (0.6294091), with a smallest cluster of 3.6606%. B selects nine. The cutoff serves the documented goal of a concise, repeatable summary without very small groups. It does not estimate a natural number of categories. [Model data](../results/clustering/algorithm_comparison.csv)
+
+## Alternative fits and sensitivity
+
+Weighted Jaccard medoids uses observed profiles as representatives and minimizes weighted distances. The update searches a bounded set including the incumbent, up to 16 frequent and 32 randomly selected profiles within a cluster, with three starts and a 40-iteration budget. SciPy gives two empty Boolean vectors distance zero and an empty/nonempty pair distance one. Mean Shift fits on three separate samples of 1,200 app IDs per scope. The flat Euclidean neighborhoods use bandwidths 1.01, 1.42 and 2.01, just above the distances corresponding to 1, 2 and 4 mismatches in binary vectors. The first sample yields 51, 7 and 1 centers in A, and 74, 9 and 1 in B. Predictions then cover the full scope. These diagnostics illustrate metric and bandwidth dependence. [Mean Shift](https://scikit-learn.org/1.7/modules/generated/sklearn.cluster.MeanShift.html) · [Validation metrics](../results/clustering/validation_metrics.json)
+
+Sensitivity fits change the data or model while retaining matching IDs for each ARI. The half tracking weight applies √0.5 to that column before Euclidean fitting, because the objective squares coordinates. A-to-B comparisons evaluate only B, and the inclusive refit compared to A uses only common A IDs. Stored overlap matching maximizes contingency intersections and supports interpretation of paired groups. ARI is invariant to group numbering. The alternative nearest-centroid check searches distance minima independently and may reuse an inclusive center. [Sensitivity results](../results/clustering/sensitivity.json)
+
+## Interpretation
+
+The five published sizes are 65,889, 27,424, 21,201, 16,715 and 14,841. Feature prevalence is counted within each assigned group. In C4, 12,725 of 16,715 apps (76.13%) are Games. Those same IDs constitute 22.93% of the 55,486 Games apps in A. The first denominator is the cluster, the second is the genre. These are exploratory partitions of self-reported declarations. App behavior, user consent, regulatory compliance and privacy risk require other evidence. [Cluster composition](../results/clustering/cluster_genres.csv) · [Feature prevalence](../results/clustering/cluster_heatmap.csv)

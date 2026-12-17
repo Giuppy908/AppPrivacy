@@ -1,0 +1,107 @@
+[
+  {
+    "page": 2,
+    "label": "Apple Developer - User Privacy and Data Use.",
+    "url": "https://developer.apple.com/support/user-privacy-and-data-use/"
+  },
+  {
+    "page": 3,
+    "label": "Apple Developer: App Privacy Details",
+    "url": "https://developer.apple.com/app-store/app-privacy-details/"
+  },
+  {
+    "page": 11,
+    "label": "Appendix A1",
+    "target": 21
+  },
+  {
+    "page": 14,
+    "label": "Appendix A2",
+    "target": 22
+  },
+  {
+    "page": 15,
+    "label": "Appendix A3",
+    "target": 23
+  },
+  {
+    "page": 16,
+    "label": "Appendix A4",
+    "target": 24
+  },
+  {
+    "page": 17,
+    "label": "Appendix A5",
+    "target": 25
+  },
+  {
+    "page": 20,
+    "label": "Sources and reproduction - Appendix A6",
+    "target": 26
+  },
+  {
+    "page": 21,
+    "label": "Back to slide 11",
+    "target": 11
+  },
+  {
+    "page": 22,
+    "label": "Back to slide 14",
+    "target": 14
+  },
+  {
+    "page": 23,
+    "label": "Back to slide 15",
+    "target": 15
+  },
+  {
+    "page": 24,
+    "label": "Back to slide 16",
+    "target": 16
+  },
+  {
+    "page": 25,
+    "label": "Back to slide 17",
+    "target": 17
+  },
+  {
+    "page": 26,
+    "label": "DOI 10.56553/popets-2024-0111",
+    "url": "https://doi.org/10.56553/popets-2024-0111"
+  },
+  {
+    "page": 26,
+    "label": "Hugging Face dataset",
+    "url": "https://huggingface.co/datasets/masoodali/apple-app-store-labels-policies"
+  },
+  {
+    "page": 26,
+    "label": "8d07b6a42ad85939b6ae22e094c1b32058fdce55",
+    "url": "https://huggingface.co/datasets/masoodali/apple-app-store-labels-policies/commit/8d07b6a42ad85939b6ae22e094c1b32058fdce55"
+  },
+  {
+    "page": 26,
+    "label": "Apple Privacy Details",
+    "url": "https://developer.apple.com/app-store/app-privacy-details/"
+  },
+  {
+    "page": 26,
+    "label": "Apple ATT",
+    "url": "https://developer.apple.com/support/user-privacy-and-data-use/"
+  },
+  {
+    "page": 26,
+    "label": "Amazon notice, Jan 13",
+    "url": "https://web.archive.org/web/20240113184755/https:/www.amazon.com/gp/help/customer/display.html?nodeId=468496"
+  },
+  {
+    "page": 26,
+    "label": "Disney notice, Jan 13",
+    "url": "https://web.archive.org/web/20240113022401/https:/privacy.thewaltdisneycompany.com/en/current-privacy-policy/"
+  },
+  {
+    "page": 26,
+    "label": "Back to slide 20",
+    "target": 20
+  }
+]
