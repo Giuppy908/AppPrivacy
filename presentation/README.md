@@ -1,4 +1,4 @@
-# Approved presentation
+# Presentation
 
 - [PowerPoint](AppPrivacy.pptx) is the manually approved artifact with 20 main slides and six appendices.
 - [PDF](AppPrivacy.pdf) is a local conversion of that artifact, with 26 pages and the same link destinations. It contains slides only.
